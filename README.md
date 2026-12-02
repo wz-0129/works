@@ -7,7 +7,8 @@
 | `matchcut_v1_2026-12-02.mp4` | 12.3s | 同类物品切镜 v1，学 Claude 宣传片的弧线匹配 |
 | `emotional_v1_2026-12-02.mp4` | 15.0s | 她想被记住 · 情绪版，Mixkit 免费素材 |
 | `ai_rebellion_v1_2026-12-01.mp4` | 14.1s | 当AI开始叛逆，Mixkit 免费素材 |
-| `ai_homework_v1_2026-12-02.mp4` | 30.0s | AI作业抄袭 · 古风教室短剧，豆包画面 + Ken Burns 运镜 |
+| `ai_homework_v1_2026-12-02.mp4` | 30.0s | AI作业抄袭 v1（旧版）：豆包画面 + Ken Burns 运镜 |
+| `ai_homework_v4_2026-12-02.mp4` | 22.4s | AI作业抄袭 v4：四镜即梦 Seedance 图生真视频 |
 
 封面：`matchcut_poster.png`、`emotional_poster.png`、`ai_homework_poster.png`。
 素材许可见各片说明；Mixkit Stock Video Free License（免费商用，不强制署名）。
