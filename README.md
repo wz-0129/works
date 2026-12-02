@@ -1,0 +1,12 @@
+# works
+
+大肥鱼做的短片成品。视频和封面都在根目录。
+
+| 文件 | 时长 | 说明 |
+| --- | --- | --- |
+| `matchcut_v1_2026-12-02.mp4` | 12.3s | 同类物品切镜 v1，学 Claude 宣传片的弧线匹配 |
+| `emotional_v1_2026-12-02.mp4` | 15.0s | 她想被记住 · 情绪版，Mixkit 免费素材 |
+| `ai_rebellion_v1_2026-12-01.mp4` | 14.1s | 当AI开始叛逆，Mixkit 免费素材 |
+
+封面：`matchcut_poster.png`、`emotional_poster.png`。
+素材许可见各片说明；Mixkit Stock Video Free License（免费商用，不强制署名）。
