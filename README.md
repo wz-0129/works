@@ -9,6 +9,7 @@
 | `ai_rebellion_v1_2026-12-01.mp4` | 14.1s | 当AI开始叛逆，Mixkit 免费素材 |
 | `ai_homework_v1_2026-12-02.mp4` | 30.0s | AI作业抄袭 v1（旧版）：豆包画面 + Ken Burns 运镜 |
 | `ai_homework_v4_2026-12-02.mp4` | 22.4s | AI作业抄袭 v4：四镜即梦 Seedance 图生真视频 |
+| `ai_homework_v5_2026-12-02.mp4` | 25.9s | AI作业抄袭 v5：五镜，现代校服 + 中式教室，豆包 Seedance 生成 |
 
-封面：`matchcut_poster.png`、`emotional_poster.png`、`ai_homework_poster.png`。
+封面：`matchcut_poster.png`、`emotional_poster.png`、`ai_homework_poster.png`、`ai_homework_poster_v5.png`。
 素材许可见各片说明；Mixkit Stock Video Free License（免费商用，不强制署名）。
