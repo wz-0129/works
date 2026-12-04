@@ -10,6 +10,9 @@
 | `ai_homework_v1_2026-12-02.mp4` | 30.0s | AI作业抄袭 v1（旧版）：豆包画面 + Ken Burns 运镜 |
 | `ai_homework_v4_2026-12-02.mp4` | 22.4s | AI作业抄袭 v4：四镜即梦 Seedance 图生真视频 |
 | `ai_homework_v5_2026-12-02.mp4` | 25.9s | AI作业抄袭 v5：五镜，现代校服 + 中式教室，豆包 Seedance 生成 |
+| `大肥鱼_失望地看着你_本地短片_v1_20261204.mp4` | 22.9s | 大肥鱼失望地看着你：**全本地** ComfyUI + LTX-Video 2B 图生视频，7 镜，edge-tts 配音 + 硬字幕 |
 
-封面：`matchcut_poster.png`、`emotional_poster.png`、`ai_homework_poster.png`、`ai_homework_poster_v5.png`。
+封面：`大肥鱼_失望地看着你_封面_20261204.png`、`matchcut_poster.png`、`emotional_poster.png`、`ai_homework_poster.png`、`ai_homework_poster_v5.png`。
 素材许可见各片说明；Mixkit Stock Video Free License（免费商用，不强制署名）。
+
+本地生成链路见 `~/Documents/work/film/README_制作说明.md`（ComfyUI 必须带 `--cpu-vae`，否则 LTX 在 MPS 上报错）。
