@@ -17,6 +17,9 @@
 | `ltx_fisherman_5s_20261204.mp4` | 5.0s | LTX 2B 文生视频样片：钓鱼人晨雾，640×352，8 步，79 秒出片 |
 | `ltx_fisherman_i2v_5s_20261204.mp4` | 5.0s | 同上首帧驱动（I2V）：构图锁住、船在漂、雾在滚，81 秒出片 |
 
+| `ltx_fisherman_5s_1280x704_2stage.mp4` | 5.0s | 两段式放大成片档：640→1280×704，320 秒出片 |
+| `ltx_fisherman_5s_768x448.mp4` | 5.0s | 中档直出 768×448，113 秒出片 |
+
 封面：`大肥鱼_失望地看着你_封面_20261204.png`、`matchcut_poster.png`、`emotional_poster.png`、`ai_homework_poster.png`、`ai_homework_poster_v5.png`。
 素材许可见各片说明；Mixkit Stock Video Free License（免费商用，不强制署名）。
 
