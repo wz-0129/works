@@ -12,7 +12,12 @@
 | `ai_homework_v5_2026-12-02.mp4` | 25.9s | AI作业抄袭 v5：五镜，现代校服 + 中式教室，豆包 Seedance 生成 |
 | `大肥鱼_失望地看着你_本地短片_v1_20261204.mp4` | 22.9s | 大肥鱼失望地看着你：**全本地** ComfyUI + LTX-Video 2B 图生视频，7 镜，edge-tts 配音 + 硬字幕 |
 
+| `ltx_fisherman_5s_20261204.mp4` | 5.0s | LTX 2B 文生视频样片：钓鱼人晨雾，640×352，8 步，79 秒出片 |
+| `ltx_fisherman_i2v_5s_20261204.mp4` | 5.0s | 同上首帧驱动（I2V）：构图锁住、船在漂、雾在滚，81 秒出片 |
+
 封面：`大肥鱼_失望地看着你_封面_20261204.png`、`matchcut_poster.png`、`emotional_poster.png`、`ai_homework_poster.png`、`ai_homework_poster_v5.png`。
 素材许可见各片说明；Mixkit Stock Video Free License（免费商用，不强制署名）。
+
+本地出片方案（实测数据 / 三个瓶颈 / 高峰期流程）见 `本地视频生成_精进方案_v1_20261204.md`。
 
 本地生成链路见 `~/Documents/work/film/README_制作说明.md`（ComfyUI 必须带 `--cpu-vae`，否则 LTX 在 MPS 上报错）。
