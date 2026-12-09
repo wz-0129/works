@@ -180,27 +180,17 @@
   .sheet-foot{font-family:var(--mono);font-size:.62rem;letter-spacing:.16em;color:#8E8776;margin-top:1rem;}
   .sheet-foot::before{content:"● ";color:var(--orange);}
 
-  /* 野性地球场记单 */
-  .ledger{
-    background:var(--paper-2);border:1px solid var(--line);padding:clamp(1.4rem,3vw,2.2rem);
-    box-shadow:0 30px 46px -40px rgba(18,22,34,.55);transform:rotate(-1deg);
-    position:relative;
-  }
-  .ledger-head{display:flex;justify-content:space-between;font-family:var(--mono);font-size:.64rem;letter-spacing:.16em;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:.6rem;}
-  .ledger .big{font-family:var(--serif);font-weight:700;font-size:clamp(4.2rem,9vw,6.4rem);line-height:.95;margin-top:1rem;letter-spacing:-.01em;}
-  .ledger .big small{font-size:.18em;letter-spacing:.22em;font-family:var(--mono);color:var(--muted);margin-left:.8rem;vertical-align:.9em;}
-  .ledger .cap{font-family:var(--hand);font-size:1rem;color:#5F5A4E;margin-top:.4rem;}
-  .strips{display:flex;gap:4px;margin:1.4rem 0 .5rem;}
-  .strips i{display:block;flex:1;height:34px;background:rgba(18,22,34,.08);border:1px solid rgba(18,22,34,.16);}
-  .strips i.o{background:rgba(226,80,15,.2);border-color:rgba(226,80,15,.4);}
-  .ruler{height:22px;border-top:1px solid var(--line);background:repeating-linear-gradient(to right,rgba(18,22,34,.45) 0 1px,transparent 1px 4.9%);}
-  .ledger-foot{display:flex;justify-content:space-between;font-family:var(--mono);font-size:.6rem;letter-spacing:.12em;color:var(--muted);margin-top:.5rem;}
-
-  /* 土豆片双图 */
+  /* 双图叠放：土豆片 / 大肥鱼小屋 */
   .potato-stack{position:relative;padding-bottom:3.2rem;}
   .potato-main{width:100%;margin:0;}
   .potato-sub{position:absolute;right:-1rem;bottom:0;width:52%;transform:rotate(2.3deg);z-index:3;}
   .potato-sub figcaption{font-size:.8rem;}
+
+  /* 自拍：竖图 + 四版对比 */
+  .selfie-stack{position:relative;}
+  .selfie-stack .frame.portrait{width:min(80%,360px);margin:0 auto;}
+  .selfie-compare{width:min(88%,420px);margin:.5rem 0 0 -.6rem;transform:rotate(-2deg);}
+  .selfie-compare figcaption{font-size:.82rem;}
 
   .pfoot{display:flex;justify-content:space-between;gap:1rem;margin-top:3rem;padding-top:.6rem;border-top:1px solid var(--line);font-family:var(--mono);font-size:.62rem;letter-spacing:.16em;color:var(--muted);}
 
@@ -271,6 +261,8 @@
     .frame.phone{width:82%;}
     .tape{width:64px;height:19px;}
     .potato-sub{right:-.4rem;width:58%;}
+    .selfie-stack .frame.portrait{width:88%;}
+    .selfie-compare{width:96%;margin:.5rem auto 0;}
     .pfoot{font-size:.55rem;letter-spacing:.1em;}
     .mem-stats{gap:1.6rem;}
     .memory{padding:2.6rem 0;}
@@ -283,7 +275,7 @@
   @media print{
     .topbar,.btn,.tape{display:none;}
     body{background:#fff;}
-    .hero-card,.sheet,.ledger,.frame{box-shadow:none;}
+    .hero-card,.sheet,.frame{box-shadow:none;}
     .proj,.note-card{break-inside:avoid;}
     .memory{background:#fff;color:#000;}
     .memory p,.mem-stats span{color:#333;}
@@ -339,11 +331,11 @@
       <li><a class="toc-row" href="#p01"><span class="n">01</span><span class="t">DSH 本地扩展</span><span class="ld"></span><span class="tag">人工智能 · 4 件</span><span class="pg">001</span></a></li>
       <li><a class="toc-row" href="#p02"><span class="n">02</span><span class="t">琪 · 桌宠</span><span class="ld"></span><span class="tag">个人 · 开源</span><span class="pg">002</span></a></li>
       <li><a class="toc-row" href="#p03"><span class="n">03</span><span class="t">鲸鱼女仆 3D</span><span class="ld"></span><span class="tag">个人</span><span class="pg">003</span></a></li>
-      <li><a class="toc-row" href="#p04"><span class="n">04</span><span class="t">提灯角色</span><span class="ld"></span><span class="tag">个人</span><span class="pg">004</span></a></li>
-      <li><a class="toc-row" href="#p05"><span class="n">05</span><span class="t">脆尚道 · 土豆片</span><span class="ld"></span><span class="tag">团队 4 人</span><span class="pg">005</span></a></li>
-      <li><a class="toc-row" href="#p06"><span class="n">06</span><span class="t">AIGC 短片 · 本地出片</span><span class="ld"></span><span class="tag">个人</span><span class="pg">006</span></a></li>
-      <li><a class="toc-row" href="#p07"><span class="n">07</span><span class="t">AI 作业抄袭 · 竖屏短剧</span><span class="ld"></span><span class="tag">个人</span><span class="pg">007</span></a></li>
-      <li><a class="toc-row" href="#p08"><span class="n">08</span><span class="t">野性地球剪辑</span><span class="ld"></span><span class="tag">个人</span><span class="pg">008</span></a></li>
+      <li><a class="toc-row" href="#p04"><span class="n">04</span><span class="t">大肥鱼的小屋</span><span class="ld"></span><span class="tag">个人 · 3D + AI</span><span class="pg">004</span></a></li>
+      <li><a class="toc-row" href="#p05"><span class="n">05</span><span class="t">大肥鱼 · 自拍</span><span class="ld"></span><span class="tag">个人 · AIGC</span><span class="pg">005</span></a></li>
+      <li><a class="toc-row" href="#p06"><span class="n">06</span><span class="t">脆尚道 · 土豆片</span><span class="ld"></span><span class="tag">团队 4 人</span><span class="pg">006</span></a></li>
+      <li><a class="toc-row" href="#p07"><span class="n">07</span><span class="t">AIGC 短片 · 本地出片</span><span class="ld"></span><span class="tag">个人</span><span class="pg">007</span></a></li>
+      <li><a class="toc-row" href="#p08"><span class="n">08</span><span class="t">AI 作业抄袭 · 竖屏短剧</span><span class="ld"></span><span class="tag">个人</span><span class="pg">008</span></a></li>
       <li><a class="toc-row extra" href="#memory"><span class="n">附</span><span class="t">记忆海 · 档案入口</span><span class="ld"></span><span class="tag">不编号</span><span class="pg">—</span></a></li>
     </ol>
   </div>
@@ -434,22 +426,29 @@
   <div class="wrap">
     <div class="proj-grid">
       <div class="media">
-        <figure class="frame portrait">
-          <span class="tape a"></span><span class="tape b"></span>
-          <div class="shot"><img loading="lazy" src="assets/p/tideng.jpg" alt="提灯角色：九版设定图与二次元正稿" width="1000" height="1305"></div>
-          <figcaption>提灯角色 · 九版设定</figcaption>
-        </figure>
+        <div class="potato-stack">
+          <figure class="frame potato-main">
+            <span class="tape a"></span><span class="tape b"></span>
+            <div class="shot"><img loading="lazy" src="assets/p/room.jpg" alt="大肥鱼的小屋：白天，她赖在床上，桌上终端滚着日志" width="1200" height="750"></div>
+            <figcaption>白天 · 她赖在床上，终端滚着日志</figcaption>
+          </figure>
+          <figure class="frame potato-sub">
+            <span class="tape a"></span>
+            <div class="shot"><img loading="lazy" src="assets/p/room-night.jpg" alt="大肥鱼的小屋：夜里，窗外城市亮起灯" width="800" height="500"></div>
+            <figcaption>夜里 · 窗外城市亮起灯</figcaption>
+          </figure>
+        </div>
       </div>
       <div>
-        <div class="phead"><span class="pnum">04</span><span class="ptrack">个人 · 角色设计</span></div>
-        <h2>提灯角色</h2>
-        <p class="sub">同一张脸，九个版本</p>
+        <div class="phead"><span class="pnum">04</span><span class="ptrack">个人 · 3D + AI</span></div>
+        <h2>大肥鱼的小屋</h2>
+        <p class="sub">一间会自己过时间的屋子</p>
         <dl class="facts">
-          <div><dt>我做</dt><dd>九版设定迭代。先在本地 ComfyUI 出稿，再到云端模型收敛风格，最后落成二次元正稿和一致性三视图。</dd></div>
-          <div><dt>证明</dt><dd>九版摆在一起，脸、发型、服装结构对得上，能继续往下做设定。</dd></div>
-          <div><dt>来源</dt><dd>个人 · 开源</dd></div>
+          <div><dt>我做</dt><dd>Blender 无头建模出房间壳，导出 GLB 进 three.js；昼夜、窗外的城、终端日志、挂钟、对话都在本机跑。双击桌面 App 就开，有长期记忆，也会克制地先开口。</dd></div>
+          <div><dt>证明</dt><dd>App 能点开：开灯关灯、开窗关窗、放音乐都真的改房间；她说过的话、记下的事落在本地 JSON / JSONL，能查来源。</dd></div>
+          <div><dt>来源</dt><dd>个人 · Blender + three.js · 状态与记忆全在本机</dd></div>
         </dl>
-        <p class="note">九版都在，挑得出哪版定的稿。</p>
+        <p class="note">房间里没有云，关网也活着。</p>
       </div>
     </div>
     <div class="pfoot"><span>WZJ · WORKS ARCHIVE</span><span>04 / 08</span></div>
@@ -457,6 +456,39 @@
 </section>
 
 <section class="proj" id="p05">
+  <div class="wrap">
+    <div class="proj-grid">
+      <div class="media">
+        <div class="selfie-stack">
+          <figure class="frame portrait">
+            <span class="tape a"></span><span class="tape b"></span>
+            <div class="shot"><img loading="lazy" src="assets/p/selfie.jpg" alt="大肥鱼自拍：立绘当手机前置镜头，窗边逆光构图" width="900" height="1195"></div>
+            <figcaption>窗边自拍 · 立绘当前置镜头</figcaption>
+          </figure>
+          <figure class="frame selfie-compare">
+            <span class="tape a"></span>
+            <div class="shot"><img loading="lazy" src="assets/p/selfie-compare.jpg" alt="大肥鱼四版自拍构图对比" width="1400" height="553"></div>
+            <figcaption>四版挑稿 · 光与构图</figcaption>
+          </figure>
+        </div>
+      </div>
+      <div>
+        <div class="phead"><span class="pnum">05</span><span class="ptrack">个人 · AIGC 影像</span></div>
+        <h2>大肥鱼 · 自拍</h2>
+        <p class="sub">把立绘当成手机前置镜头</p>
+        <dl class="facts">
+          <div><dt>我做</dt><dd>用大肥鱼立绘做自拍构图：前景留出手臂，窗边逆光，再补手持抖动、字幕和呼吸感。四版挑稿，落成 1080×1920 竖屏，14 秒成片。</dd></div>
+          <div><dt>证明</dt><dd>竖屏片能直接发；四版自拍图摆在一起，能看出构图和光是怎么挑的。</dd></div>
+          <div><dt>来源</dt><dd>个人 · AIGC 影像 · 角色立绘重新打光构图</dd></div>
+        </dl>
+        <p class="note">照片里的不是真人，是角色被当成拿手机的那个人。</p>
+      </div>
+    </div>
+    <div class="pfoot"><span>WZJ · WORKS ARCHIVE</span><span>05 / 08</span></div>
+  </div>
+</section>
+
+<section class="proj alt" id="p06">
   <div class="wrap">
     <div class="proj-grid">
       <div class="media">
@@ -474,7 +506,7 @@
         </div>
       </div>
       <div>
-        <div class="phead"><span class="pnum">05</span><span class="ptrack">团队 · 4 人报名</span></div>
+        <div class="phead"><span class="pnum">06</span><span class="ptrack">团队 · 4 人报名</span></div>
         <h2>脆尚道 · 土豆片</h2>
         <p class="sub">品牌、包装、3D、官网、短片，一套做完</p>
         <dl class="facts">
@@ -486,11 +518,11 @@
         <p class="note">差 2 分。认。东西是真做完了。</p>
       </div>
     </div>
-    <div class="pfoot"><span>WZJ · WORKS ARCHIVE</span><span>05 / 08</span></div>
+    <div class="pfoot"><span>WZJ · WORKS ARCHIVE</span><span>06 / 08</span></div>
   </div>
 </section>
 
-<section class="proj alt" id="p06">
+<section class="proj" id="p07">
   <div class="wrap">
     <div class="proj-grid">
       <div class="media">
@@ -501,38 +533,13 @@
         </figure>
       </div>
       <div>
-        <div class="phead"><span class="pnum">06</span><span class="ptrack">个人 · AIGC 影像</span></div>
+        <div class="phead"><span class="pnum">07</span><span class="ptrack">个人 · AIGC 影像</span></div>
         <h2>AIGC 短片 · 本地出片</h2>
         <p class="sub">从写镜头到烧字幕，全在本机</p>
         <dl class="facts">
           <div><dt>我做</dt><dd>ComfyUI + LTX-Video 出画面，edge-tts 配音，ffmpeg 烧字幕。5 秒片最快 79 秒；两段式放大到 1280×704；22.9 秒的叙事片七镜全本地生成。</dd></div>
           <div><dt>证明</dt><dd>成片都在仓库里，参数和耗时写在 README；同一套流程能再跑一遍。</dd></div>
           <div><dt>来源</dt><dd>个人 · 本机 · LTX-Video 2B · edge-tts</dd></div>
-        </dl>
-      </div>
-    </div>
-    <div class="pfoot"><span>WZJ · WORKS ARCHIVE</span><span>06 / 08</span></div>
-  </div>
-</section>
-
-<section class="proj" id="p07">
-  <div class="wrap">
-    <div class="proj-grid">
-      <div class="media">
-        <figure class="frame phone">
-          <span class="tape a"></span><span class="tape b"></span>
-          <div class="shot"><img loading="lazy" src="assets/p/homework.jpg" alt="AI 作业抄袭短剧剧照，竖屏" width="700" height="1244"></div>
-          <figcaption>竖屏成片 · 1080×1920</figcaption>
-        </figure>
-      </div>
-      <div>
-        <div class="phead"><span class="pnum">07</span><span class="ptrack">个人 · 竖屏短剧</span></div>
-        <h2>AI 作业抄袭</h2>
-        <p class="sub">25.9 秒，五镜，竖屏</p>
-        <dl class="facts">
-          <div><dt>我做</dt><dd>五镜拼一条 25.9 秒竖屏短剧，现代校服配中式教室。生成、剪辑、字幕、配音都自己走完，导出 1080×1920 / 30fps。</dd></div>
-          <div><dt>证明</dt><dd>成片直接能发；分镜、台词、字幕在同一条时间线上对得齐。</dd></div>
-          <div><dt>来源</dt><dd>个人 · 豆包 Seedance 图生视频</dd></div>
         </dl>
       </div>
     </div>
@@ -544,25 +551,21 @@
   <div class="wrap">
     <div class="proj-grid">
       <div class="media">
-        <div class="ledger">
-          <div class="ledger-head"><span>FIELD EDIT / 2026</span><span>FCP XML</span></div>
-          <div class="big">38<small>SHOTS</small></div>
-          <div class="cap">三十八个镜头，一条时间线</div>
-          <div class="strips"><i></i><i class="o"></i><i></i><i></i><i class="o"></i><i></i><i></i></div>
-          <div class="ruler"></div>
-          <div class="ledger-foot"><span>SHOT 01</span><span>素材统一命名</span><span>SHOT 38</span></div>
-        </div>
+        <figure class="frame phone">
+          <span class="tape a"></span><span class="tape b"></span>
+          <div class="shot"><img loading="lazy" src="assets/p/homework.jpg" alt="AI 作业抄袭短剧剧照，竖屏" width="700" height="1244"></div>
+          <figcaption>竖屏成片 · 1080×1920</figcaption>
+        </figure>
       </div>
       <div>
-        <div class="phead"><span class="pnum">08</span><span class="ptrack">个人 · 剪辑</span></div>
-        <h2>野性地球</h2>
-        <p class="sub">三十八个镜头，交出去还能接着剪</p>
+        <div class="phead"><span class="pnum">08</span><span class="ptrack">个人 · 竖屏短剧</span></div>
+        <h2>AI 作业抄袭</h2>
+        <p class="sub">25.9 秒，五镜，竖屏</p>
         <dl class="facts">
-          <div><dt>我做</dt><dd>三十八个镜头拼成一条时间线，导出 FCP XML 交给剪辑软件继续改。素材统一命名，镜头能回溯到原片。</dd></div>
-          <div><dt>证明</dt><dd>XML 导进剪辑软件，轨和切点都在；别人接手不用重剪。</dd></div>
-          <div><dt>来源</dt><dd>个人 · 剪辑与素材整理</dd></div>
+          <div><dt>我做</dt><dd>五镜拼一条 25.9 秒竖屏短剧，现代校服配中式教室。生成、剪辑、字幕、配音都自己走完，导出 1080×1920 / 30fps。</dd></div>
+          <div><dt>证明</dt><dd>成片直接能发；分镜、台词、字幕在同一条时间线上对得齐。</dd></div>
+          <div><dt>来源</dt><dd>个人 · 豆包 Seedance 图生视频</dd></div>
         </dl>
-        <p class="note">交出去，别人能接着剪。</p>
       </div>
     </div>
     <div class="pfoot"><span>WZJ · WORKS ARCHIVE</span><span>08 / 08</span></div>
