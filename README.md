@@ -2,7 +2,7 @@
 
 # works · 本地 AI 生成短片
 
-**片子是跑出来的。** ComfyUI + LTX-Video 出画面，edge-tts 配声，ffmpeg 烧字幕——素材不出这台机器。
+这个仓库放我做的短片。都在同一台 MacBook 上跑出来：ComfyUI + LTX-Video 出画面，edge-tts 配声，ffmpeg 烧字幕，素材不出机器。
 
 **在线点开** → <https://wz-0129.github.io/works/>　项目墙：九个项目 + 十项技术，里面还能直接点开记忆海与脆尚道 3D 展厅。
 
