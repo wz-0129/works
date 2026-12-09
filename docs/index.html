@@ -3,423 +3,633 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>王祖俊杰 · 我做的九个东西</title>
+<title>王祖俊杰 · 我做的八组东西</title>
+<meta name="description" content="王祖俊杰 2026 人工智能赛道校赛作品档案：8 组作品，每组写清我做了什么、拿什么证明、东西从哪来。">
+<meta name="theme-color" content="#F3EEE3">
 <style>
   :root{
-    --bg:#0E1013; --ink:#F3EEE3; --ink2:#9C978C; --line:rgba(243,238,227,.14);
-    --accent:#FF6A2B; --accent-ink:#FF8A52;
-    --dark:#101014; --dark2:#1A1A20;
+    --paper:#F3EEE3;
+    --paper-2:#FAF6EC;
+    --ink:#121622;
+    --ink-2:#3B3F4A;
+    --muted:#6E6A60;
+    --line:rgba(18,22,34,.22);
+    --line-soft:rgba(18,22,34,.11);
+    --orange:#E2500F;
+    --stamp:#B23A28;
+    --navy:#121622;
+    --serif:"Songti SC","STSong","SimSun",serif;
+    --sans:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",-apple-system,sans-serif;
+    --hand:"Kaiti SC","STKaiti","KaiTi",serif;
+    --mono:"SF Mono",ui-monospace,Menlo,Consolas,monospace;
   }
   *{margin:0;padding:0;box-sizing:border-box;}
   html{font-size:100%;-webkit-text-size-adjust:100%;scroll-behavior:smooth;}
-  body::before{
-    content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
-    background:
-      radial-gradient(62vw 52vh at 80% -10%, rgba(255,106,43,.20), transparent 68%),
-      radial-gradient(52vw 44vh at 8% 8%, rgba(126,146,186,.13), transparent 72%),
-      radial-gradient(75vw 62vh at 46% 112%, rgba(255,106,43,.09), transparent 70%);
-  }
-  body{position:relative;
-    background:var(--bg);color:var(--ink);
-    font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","PingFang SC","Helvetica Neue",Arial,sans-serif;
-    font-size:1.0625rem;line-height:1.5;letter-spacing:0;
-    font-optical-sizing:auto;font-synthesis:none;-webkit-tap-highlight-color:transparent;
+  body{
+    background-color:var(--paper);
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='0.05'/%3E%3C/svg%3E");
+    color:var(--ink);
+    font-family:var(--sans);
+    font-size:1rem;line-height:1.7;
     overflow-x:hidden;
+    -webkit-font-smoothing:antialiased;
   }
-  .wrap{max-width:1080px;margin:0 auto;padding:0 1.5rem;}
-  img{display:block;max-width:100%;}
+  img{display:block;max-width:100%;height:auto;}
+  a{color:inherit;}
+  a:focus-visible{outline:2px solid var(--orange);outline-offset:4px;}
+  ::selection{background:rgba(226,80,15,.22);}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 1.75rem;}
+  section{scroll-margin-top:4.5rem;}
 
-  /* nav */
-  .nav{position:sticky;top:0;z-index:50;background:rgba(14,16,19,.72);
-    backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);
-    border-bottom:1px solid var(--line);}
-  .nav .in{max-width:1080px;margin:0 auto;padding:0 1.5rem;height:3.25rem;display:flex;
-    align-items:center;justify-content:space-between;font-size:.8125rem;color:var(--ink2);}
-  .nav b{font-weight:600;color:var(--ink);font-size:.875rem;letter-spacing:-.01em;}
+  /* 顶栏 */
+  .topbar{
+    position:sticky;top:0;z-index:50;
+    background:rgba(243,238,227,.9);
+    -webkit-backdrop-filter:saturate(160%) blur(14px);
+    backdrop-filter:saturate(160%) blur(14px);
+    border-bottom:1px solid var(--line-soft);
+  }
+  .topbar .in{max-width:1120px;margin:0 auto;padding:.82rem 1.75rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;}
+  .brand{display:inline-flex;align-items:center;gap:.55rem;text-decoration:none;font-family:var(--serif);font-weight:700;font-size:.9rem;letter-spacing:.08em;}
+  .brand::before{content:"";width:9px;height:9px;background:var(--orange);display:block;}
+  .topbar nav{display:flex;gap:1.4rem;font-size:.76rem;letter-spacing:.1em;}
+  .topbar nav a{text-decoration:none;color:var(--muted);padding:.3rem 0;border-bottom:1px solid transparent;}
+  .topbar nav a:hover{color:var(--ink);border-bottom-color:var(--ink);}
 
-  /* hero */
-  header{padding:6.5rem 0 0;text-align:center;}
-  .eyebrow{font-size:.9375rem;color:var(--ink2);font-weight:600;}
-  h1{font-size:clamp(2.5rem,7vw,4.25rem);line-height:1.06;letter-spacing:-.025em;font-weight:600;margin-top:.75rem;text-wrap:balance;}
-  h1 span{color:var(--accent);}
-  .lead{font-size:clamp(1.0625rem,2.2vw,1.375rem);line-height:1.45;color:var(--ink2);
-    max-width:38rem;margin:1.5rem auto 0;text-wrap:balance;}
-  .stats{display:flex;justify-content:center;margin-top:3.5rem;flex-wrap:wrap;}
-  .stat{padding:0 2.5rem;text-align:center;}
-  .stat + .stat{border-left:1px solid var(--line);}
-  .stat b{display:block;font-size:clamp(2.25rem,5vw,3.25rem);font-weight:600;letter-spacing:-.02em;line-height:1.05;font-variant-numeric:tabular-nums;}
-  .stat i{font-style:normal;font-size:.42em;color:var(--accent);margin-left:.12em;}
-  .stat span{display:block;font-size:.875rem;color:var(--ink2);margin-top:.4rem;}
+  /* 首屏档案卡 */
+  .hero{padding:3.2rem 0 0;}
+  .hero-card{
+    position:relative;background:var(--paper-2);
+    border:1px solid var(--line);
+    box-shadow:0 1px 0 rgba(255,255,255,.9) inset, 0 26px 50px -42px rgba(18,22,34,.55);
+    padding:clamp(1.5rem,4.2vw,3.6rem);
+    display:grid;grid-template-columns:1.45fr .55fr;gap:clamp(1.5rem,4vw,3rem);
+  }
+  .hero-card::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:var(--orange);}
+  .eyebrow{font-family:var(--mono);font-size:.72rem;letter-spacing:.18em;color:var(--orange);}
+  .hero h1{
+    font-family:var(--serif);font-weight:700;
+    font-size:clamp(2.9rem,7vw,4.9rem);
+    line-height:1.06;letter-spacing:.02em;margin:.9rem 0 0;
+  }
+  .hero h1 em{font-style:normal;color:var(--orange);}
+  .lead{margin-top:1.4rem;max-width:34rem;font-size:1rem;line-height:1.9;color:var(--ink-2);}
+  .hero-meta{border-left:1px solid var(--line-soft);padding-left:clamp(1rem,3vw,2rem);display:flex;flex-direction:column;justify-content:space-between;}
+  .stamp{
+    width:118px;height:118px;border:2.5px solid var(--stamp);border-radius:50%;
+    color:var(--stamp);font-family:var(--serif);font-weight:700;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;
+    transform:rotate(-8deg);position:relative;opacity:.88;margin-left:auto;
+  }
+  .stamp::before{content:"";position:absolute;inset:6px;border:1px solid var(--stamp);border-radius:50%;}
+  .stamp i{font-style:normal;font-size:1.45rem;line-height:1.1;letter-spacing:.06em;}
+  .stamp b{font-size:.78rem;letter-spacing:.16em;}
+  .stamp span{font-size:.5rem;letter-spacing:.1em;font-weight:400;}
+  .hero-meta dl{margin-top:1.6rem;border-top:1px solid var(--line);}
+  .hero-meta dl div{display:flex;justify-content:space-between;gap:1rem;padding:.52rem 0;border-bottom:1px dotted var(--line-soft);font-size:.78rem;}
+  .hero-meta dt{color:var(--muted);white-space:nowrap;}
+  .hero-meta dd{font-family:var(--mono);font-size:.72rem;text-align:right;}
 
-  /* hero 大图 */
-  .hero-media{margin-top:4rem;position:relative;overflow:hidden;border-radius:1.5rem;background:#0C0C10;}
-  .hero-media img{width:100%;height:auto;will-change:transform;}
-  .hero-media .cap{position:absolute;left:0;right:0;bottom:0;padding:1.25rem 1.5rem;
-    background:linear-gradient(to top,rgba(0,0,0,.62),transparent);
-    color:#fff;font-size:.875rem;letter-spacing:.01em;}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:2.4rem;}
+  .stat{padding:1.35rem .8rem;text-align:center;border-left:1px solid var(--line-soft);}
+  .stat:first-child{border-left:0;}
+  .stat b{display:block;font-family:var(--serif);font-size:clamp(1.8rem,4vw,2.6rem);font-weight:700;line-height:1;letter-spacing:.01em;}
+  .stat span{display:block;margin-top:.5rem;font-size:.72rem;color:var(--muted);letter-spacing:.06em;}
 
-  /* sections */
-  section{padding:7rem 0 0;}
-  .sh{font-size:clamp(1.75rem,4vw,2.5rem);font-weight:600;letter-spacing:-.02em;line-height:1.15;text-wrap:balance;}
-  .sd{font-size:1.0625rem;color:var(--ink2);margin-top:.75rem;max-width:40rem;}
+  /* 目录 */
+  .sec{padding-top:4.6rem;}
+  .sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;border-bottom:2px solid var(--ink);padding-bottom:.75rem;}
+  .sec-head h2{font-family:var(--serif);font-size:clamp(1.4rem,3vw,1.85rem);letter-spacing:.08em;}
+  .sec-head span{font-family:var(--mono);font-size:.66rem;letter-spacing:.2em;color:var(--muted);}
+  .toc-list{list-style:none;}
+  .toc-row{
+    display:grid;grid-template-columns:2.6rem auto 1fr auto 3.2rem;gap:.9rem;align-items:baseline;
+    padding:.92rem .2rem;border-bottom:1px solid var(--line-soft);text-decoration:none;
+    transition:background .18s ease,padding-left .18s ease;
+  }
+  .toc-row:hover{background:rgba(226,80,15,.05);padding-left:.6rem;}
+  .toc-row .n{font-family:var(--mono);font-size:.72rem;color:var(--orange);letter-spacing:.08em;}
+  .toc-row .t{font-family:var(--serif);font-size:1rem;font-weight:700;letter-spacing:.04em;}
+  .toc-row .ld{border-bottom:1px dotted var(--line);transform:translateY(-.32rem);}
+  .toc-row .tag{font-size:.7rem;color:var(--muted);letter-spacing:.06em;}
+  .toc-row .pg{font-family:var(--mono);font-size:.68rem;color:var(--muted);text-align:right;}
+  .toc-row.extra .t{color:var(--ink);}
+  .toc-row.extra .n{color:var(--muted);}
 
-  /* feature */
-  .feature{display:grid;grid-template-columns:1.15fr .85fr;gap:3.5rem;align-items:center;margin-top:3rem;}
-  .feature .media{border-radius:1.25rem;overflow:hidden;background:#0C0C10;}
-  .feature .media img{width:100%;}
-  .feature h3{font-size:clamp(1.5rem,3vw,2rem);letter-spacing:-.02em;font-weight:600;line-height:1.2;}
-  .feature p{color:var(--ink2);margin-top:1rem;line-height:1.6;}
-  .feature .facts{margin-top:1.5rem;border-top:1px solid var(--line);}
-  .feature .facts div{display:flex;justify-content:space-between;padding:.7rem 0;border-bottom:1px solid var(--line);font-size:.9375rem;}
-  .feature .facts span{color:var(--ink2);}
+  /* 作品区 */
+  .proj{padding-top:4.8rem;}
+  .proj-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:clamp(1.6rem,4.5vw,3.6rem);align-items:center;}
+  .proj.alt .media{order:2;}
+  .phead{display:flex;align-items:center;gap:.9rem;margin-bottom:.55rem;}
+  .pnum{font-family:var(--serif);font-weight:700;font-size:1.5rem;color:var(--orange);line-height:1;}
+  .pnum::after{content:"";display:inline-block;width:2.2rem;height:1px;background:var(--line);vertical-align:.35rem;margin-left:.9rem;}
+  .ptrack{font-family:var(--mono);font-size:.66rem;letter-spacing:.18em;color:var(--muted);}
+  .proj h2{font-family:var(--serif);font-size:clamp(1.75rem,3.6vw,2.5rem);line-height:1.18;letter-spacing:.03em;}
+  .sub{margin-top:.45rem;font-size:.88rem;color:var(--muted);letter-spacing:.02em;}
 
-  /* 技术 */
-  .spec{margin-top:3rem;border-top:1px solid var(--line);}
-  .spec .row{display:grid;grid-template-columns:14rem 1fr 7.5rem;gap:1.5rem;align-items:baseline;
-    padding:1.1rem 0;border-bottom:1px solid var(--line);}
-  .spec .k{font-size:1.0625rem;font-weight:600;letter-spacing:-.01em;}
-  .spec .v{font-size:.9375rem;color:var(--ink2);line-height:1.5;}
-  .spec .s{font-size:.875rem;color:var(--ink2);text-align:right;white-space:nowrap;}
-  .spec .s.on{color:var(--accent-ink);}
-  .spec .s.on::before{content:"●";font-size:.5em;vertical-align:.15em;margin-right:.4em;color:var(--accent);}
+  .facts{margin-top:1.6rem;border-top:1px solid var(--line);}
+  .facts > div{display:grid;grid-template-columns:4.3rem 1fr;gap:1rem;padding:.92rem 0;border-bottom:1px solid var(--line-soft);}
+  .facts dt{font-family:var(--serif);font-size:.92rem;font-weight:700;letter-spacing:.12em;padding-top:.15rem;}
+  .facts dt::before{content:"";display:inline-block;width:5px;height:5px;background:var(--orange);margin-right:.45rem;vertical-align:.12em;}
+  .facts dd{font-size:.9rem;line-height:1.8;color:var(--ink-2);}
+  .facts dd a{color:var(--ink);text-decoration:none;border-bottom:1px solid rgba(226,80,15,.55);}
+  .facts dd a:hover{color:var(--orange);}
+  .note{
+    display:inline-block;margin-top:1.1rem;font-family:var(--hand);font-size:1.05rem;color:#5C4A3B;
+    transform:rotate(-.7deg);
+    background:linear-gradient(transparent 64%, rgba(226,80,15,.15) 64%);
+    padding:0 .18rem;
+  }
+  .note::before{content:"↳ ";color:var(--orange);}
 
-  /* 项目 */
-  .works{margin-top:4rem;display:flex;flex-direction:column;gap:6rem;}
-  .work{display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;align-items:center;}
-  .work:nth-child(even) .media{order:2;}
-  .work .media{border-radius:1.25rem;overflow:hidden;background:#0C0C10;aspect-ratio:16/11;}
-  .work .media img{width:100%;height:100%;object-fit:cover;}
-  .work .media.portrait{aspect-ratio:4/5;}
-  .work .media.portrait img{object-position:50% 22%;}
-  .work .no{font-size:.8125rem;color:var(--ink2);font-variant-numeric:tabular-nums;letter-spacing:.06em;}
-  .work h3{font-size:clamp(1.375rem,2.6vw,1.75rem);letter-spacing:-.02em;font-weight:600;line-height:1.25;margin-top:.5rem;}
-  .work p{color:var(--ink2);margin-top:.9rem;line-height:1.65;}
-  .work .meta{margin-top:1.25rem;display:flex;flex-wrap:wrap;gap:.45rem;}
-  .work .meta span{font-size:.75rem;color:var(--ink2);border:1px solid var(--line);
-    border-radius:999px;padding:.28rem .7rem;letter-spacing:.01em;}
-  .work .src{margin-top:1rem;font-size:.8125rem;color:var(--ink2);}
-  .work .src em{font-style:normal;color:var(--accent-ink);}
+  /* 照片 */
+  .frame{
+    position:relative;background:#FFFCF5;border:1px solid rgba(18,22,34,.16);
+    padding:10px 10px 46px;
+    box-shadow:0 30px 46px -40px rgba(18,22,34,.65), 0 1px 0 rgba(255,255,255,.9) inset;
+    transform:rotate(-1.3deg);
+  }
+  .proj.alt .frame{transform:rotate(1.2deg);}
+  .frame .shot{border:1px solid rgba(18,22,34,.1);overflow:hidden;background:#E9E2D4;}
+  .frame .shot img{width:100%;}
+  .frame figcaption{
+    position:absolute;left:12px;right:12px;bottom:10px;text-align:center;
+    font-family:var(--hand);font-size:.92rem;color:#5F5A4E;
+  }
+  .frame figcaption a{text-decoration:none;border-bottom:1px solid rgba(226,80,15,.4);}
+  .frame figcaption a:hover{color:var(--orange);}
+  .frame.portrait{width:min(86%,400px);margin:0 auto;}
+  .frame.phone{width:min(70%,300px);margin:0 auto;}
+  .tape{position:absolute;display:block;width:86px;height:23px;background:linear-gradient(105deg,rgba(228,209,164,.85),rgba(238,224,188,.62));box-shadow:0 1px 2px rgba(18,22,34,.12);z-index:2;}
+  .tape.a{top:-11px;left:-16px;transform:rotate(-7deg);clip-path:polygon(2% 6%,98% 0,100% 92%,0 100%);}
+  .tape.b{top:-9px;right:-14px;transform:rotate(6deg);clip-path:polygon(0 0,97% 4%,100% 88%,3% 100%);}
 
-  /* 文字卡（无图） */
-  .txtcard{background:#0C0C10;color:#E9E9EC;border-radius:1.25rem;padding:2.25rem 2rem;aspect-ratio:16/11;
-    display:flex;flex-direction:column;justify-content:center;}
-  .txtcard.soft{background:#F0F0F3;color:var(--ink);}
-  .txtcard .mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.8125rem;
-    line-height:2;color:#9A9AA3;letter-spacing:0;}
-  .txtcard .mono b{color:#fff;font-weight:500;}
-  .txtcard.soft .mono{color:var(--ink2);} .txtcard.soft .mono b{color:var(--ink);}
+  /* DSH 深色打印件 */
+  .sheet{
+    position:relative;background:var(--navy);color:#EFE9DC;
+    padding:clamp(1.4rem,3vw,2.2rem);transform:rotate(-.8deg);
+    box-shadow:0 34px 50px -40px rgba(18,22,34,.9);
+  }
+  .sheet::after{content:"";position:absolute;inset:8px;border:1px solid rgba(239,233,220,.16);pointer-events:none;}
+  .sheet-head{display:flex;justify-content:space-between;gap:1rem;font-family:var(--mono);font-size:.64rem;letter-spacing:.18em;color:#A9A291;border-bottom:1px solid rgba(239,233,220,.25);padding-bottom:.7rem;}
+  .sheet-head b{color:var(--orange);font-weight:600;}
+  .plug{list-style:none;margin:1rem 0 .4rem;}
+  .plug li{display:flex;justify-content:space-between;gap:1rem;padding:.82rem 0;border-bottom:1px dashed rgba(239,233,220,.2);flex-wrap:wrap;}
+  .plug b{font-family:var(--mono);font-size:.76rem;font-weight:600;color:#fff;letter-spacing:.02em;}
+  .plug span{font-size:.82rem;color:#C6BFB0;}
+  .sheet-foot{font-family:var(--mono);font-size:.62rem;letter-spacing:.16em;color:#8E8776;margin-top:1rem;}
+  .sheet-foot::before{content:"● ";color:var(--orange);}
 
-  /* CTA */
-  .cta{display:flex;gap:.875rem;flex-wrap:wrap;margin-top:2.5rem;}
-  .btn{display:inline-flex;align-items:center;gap:.5rem;padding:.95rem 1.65rem;border-radius:999px;
-    font-size:1rem;font-weight:500;text-decoration:none;border:1px solid var(--line);
-    background:#fff;color:var(--ink);transition:background .22s ease,border-color .22s ease,transform .1s ease-out;}
-  .btn:hover{background:#F5F5F7;border-color:rgba(0,0,0,.18);}
-  .btn:active{transform:scale(.97);}
-  .btn.primary{background:var(--ink);color:#fff;border-color:var(--ink);}
-  .btn .ar{color:var(--ink2);} .btn.primary .ar{color:rgba(255,255,255,.65);}
+  /* 野性地球场记单 */
+  .ledger{
+    background:var(--paper-2);border:1px solid var(--line);padding:clamp(1.4rem,3vw,2.2rem);
+    box-shadow:0 30px 46px -40px rgba(18,22,34,.55);transform:rotate(-1deg);
+    position:relative;
+  }
+  .ledger-head{display:flex;justify-content:space-between;font-family:var(--mono);font-size:.64rem;letter-spacing:.16em;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:.6rem;}
+  .ledger .big{font-family:var(--serif);font-weight:700;font-size:clamp(4.2rem,9vw,6.4rem);line-height:.95;margin-top:1rem;letter-spacing:-.01em;}
+  .ledger .big small{font-size:.18em;letter-spacing:.22em;font-family:var(--mono);color:var(--muted);margin-left:.8rem;vertical-align:.9em;}
+  .ledger .cap{font-family:var(--hand);font-size:1rem;color:#5F5A4E;margin-top:.4rem;}
+  .strips{display:flex;gap:4px;margin:1.4rem 0 .5rem;}
+  .strips i{display:block;flex:1;height:34px;background:rgba(18,22,34,.08);border:1px solid rgba(18,22,34,.16);}
+  .strips i.o{background:rgba(226,80,15,.2);border-color:rgba(226,80,15,.4);}
+  .ruler{height:22px;border-top:1px solid var(--line);background:repeating-linear-gradient(to right,rgba(18,22,34,.45) 0 1px,transparent 1px 4.9%);}
+  .ledger-foot{display:flex;justify-content:space-between;font-family:var(--mono);font-size:.6rem;letter-spacing:.12em;color:var(--muted);margin-top:.5rem;}
 
-  footer{margin-top:7rem;border-top:1px solid var(--line);padding:1.75rem 0 3.5rem;}
-  footer .in{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8125rem;color:var(--ink2);}
-  footer a{color:var(--ink2);text-decoration:none;display:inline-block;padding:.875rem 0;min-height:2.75rem;}
-  footer a:hover{color:var(--accent);}
+  /* 土豆片双图 */
+  .potato-stack{position:relative;padding-bottom:3.2rem;}
+  .potato-main{width:100%;margin:0;}
+  .potato-sub{position:absolute;right:-1rem;bottom:0;width:52%;transform:rotate(2.3deg);z-index:3;}
+  .potato-sub figcaption{font-size:.8rem;}
 
-  /* 滚动渐显：默认可见；只有 JS 生效时才加 .pre */
-  .reveal{will-change:transform,opacity;}
-  .reveal.pre{opacity:0;transform:translateY(1.5rem);}
-  .reveal.in{opacity:1;transform:none;
-    transition:opacity .7s cubic-bezier(.22,.61,.36,1),transform .7s cubic-bezier(.22,.61,.36,1);}
+  .pfoot{display:flex;justify-content:space-between;gap:1rem;margin-top:3rem;padding-top:.6rem;border-top:1px solid var(--line);font-family:var(--mono);font-size:.62rem;letter-spacing:.16em;color:var(--muted);}
 
+  /* 记忆海 */
+  .memory{position:relative;overflow:hidden;background:var(--navy);color:#EFE9DC;margin-top:5.6rem;padding:clamp(3rem,7vw,5.2rem) 0;}
+  .memory::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 80% at 88% 6%,rgba(226,80,15,.2),transparent 62%);pointer-events:none;}
+  .mem-grid{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(2rem,5vw,4rem);align-items:center;}
+  .mem-kicker{font-family:var(--mono);font-size:.68rem;letter-spacing:.22em;color:var(--orange);}
+  .memory h2{font-family:var(--serif);font-size:clamp(2.4rem,5vw,3.6rem);line-height:1.1;letter-spacing:.04em;margin:.7rem 0 0;}
+  .memory p{margin-top:1rem;color:#C9C2B4;font-size:.95rem;line-height:1.9;max-width:32rem;}
+  .mem-stats{display:flex;gap:2.4rem;margin:1.6rem 0 1.8rem;flex-wrap:wrap;}
+  .mem-stats b{display:block;font-family:var(--serif);font-size:1.9rem;line-height:1.1;}
+  .mem-stats span{display:block;font-size:.7rem;color:#9C9587;letter-spacing:.08em;margin-top:.2rem;}
+  .btn{display:inline-flex;align-items:center;gap:.6rem;padding:.85rem 1.5rem;background:var(--orange);color:#fff;text-decoration:none;font-size:.88rem;letter-spacing:.08em;}
+  .btn:hover{background:#C9450B;}
+  .mem-shot{display:block;position:relative;background:#EDE7DA;padding:9px 9px 36px;transform:rotate(1.6deg);box-shadow:0 34px 50px -34px rgba(0,0,0,.7);text-decoration:none;}
+  .mem-shot img{border:1px solid rgba(18,22,34,.12);}
+  .mem-shot span{position:absolute;left:10px;right:10px;bottom:9px;text-align:center;font-family:var(--hand);font-size:.9rem;color:#5F5A4E;}
+  .mem-shot .tape{background:linear-gradient(105deg,rgba(228,209,164,.9),rgba(238,224,188,.7));}
+
+  /* 三点口径 */
+  .notes{padding-top:5rem;}
+  .note-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1.2rem,3vw,2.4rem);margin-top:2rem;}
+  .note-card{border-top:2px solid var(--ink);padding-top:1rem;}
+  .note-card .n{font-family:var(--serif);font-weight:700;font-size:1.5rem;color:var(--orange);line-height:1;}
+  .note-card h3{font-family:var(--serif);font-size:1.05rem;letter-spacing:.06em;margin:.55rem 0 .45rem;}
+  .note-card p{font-size:.86rem;line-height:1.85;color:var(--ink-2);}
+
+  footer{margin-top:5.6rem;border-top:2px solid var(--ink);padding:1.4rem 0 3rem;}
+  .foot{display:flex;justify-content:space-between;gap:1.4rem;flex-wrap:wrap;font-size:.72rem;color:var(--muted);letter-spacing:.04em;}
+  .foot .links{display:flex;gap:1.4rem;flex-wrap:wrap;}
+  .foot a{text-decoration:none;color:var(--ink);border-bottom:1px solid var(--line);padding-bottom:1px;}
+  .foot a:hover{color:var(--orange);border-bottom-color:var(--orange);}
+
+  @media (max-width:900px){
+    .hero-card{grid-template-columns:1fr;}
+    .hero-meta{border-left:0;border-top:1px solid var(--line-soft);padding-left:0;padding-top:1.2rem;flex-direction:row;align-items:flex-end;gap:1.5rem;}
+    .stamp{margin:0;flex:0 0 auto;}
+    .hero-meta dl{flex:1;margin-top:0;border-top:0;}
+    .stats{grid-template-columns:repeat(2,1fr);}
+    .stat:nth-child(3){border-left:0;}
+    .stat:nth-child(n+3){border-top:1px solid var(--line-soft);}
+    .proj-grid{grid-template-columns:1fr;gap:1.8rem;}
+    .proj.alt .media{order:0;}
+    .proj.alt .frame{transform:rotate(-1.2deg);}
+    .mem-grid{grid-template-columns:1fr;}
+    .mem-shot{max-width:560px;}
+    .note-grid{grid-template-columns:1fr;gap:1.6rem;}
+    .note-card p{max-width:38rem;}
+  }
+  @media (max-width:640px){
+    .wrap{padding:0 1.15rem;}
+    .topbar .in{padding:.72rem 1.15rem;}
+    .topbar nav{gap:1rem;}
+    .brand{font-size:.8rem;letter-spacing:.04em;}
+    .hero{padding-top:2.2rem;}
+    .hero h1{font-size:2.75rem;}
+    .lead{font-size:.94rem;}
+    .hero-meta{flex-direction:column;align-items:flex-start;}
+    .stamp{width:100px;height:100px;}
+    .stat{padding:1.1rem .4rem;}
+    .stat span{font-size:.66rem;}
+    .toc-row{grid-template-columns:2.1rem 1fr 2.8rem;gap:.7rem;}
+    .toc-row .ld,.toc-row .tag{display:none;}
+    .facts > div{grid-template-columns:3.6rem 1fr;gap:.75rem;}
+    .frame{padding:7px 7px 40px;}
+    .frame.portrait{width:100%;}
+    .frame.phone{width:82%;}
+    .tape{width:64px;height:19px;}
+    .potato-sub{right:-.4rem;width:58%;}
+    .pfoot{font-size:.55rem;letter-spacing:.1em;}
+    .mem-stats{gap:1.6rem;}
+    .memory{padding:2.6rem 0;}
+    .foot{flex-direction:column;gap:.9rem;}
+  }
   @media (prefers-reduced-motion:reduce){
     html{scroll-behavior:auto;}
-    .reveal.pre{opacity:1;transform:none;}
-    .reveal.in{transition:none;}
-    .btn{transition:none;}
-    .hero-media img{transform:none!important;}
+    .toc-row{transition:none;}
   }
-  @media (max-width:820px){
-    header{padding-top:4rem;}
-    .stats{margin-top:2.5rem;gap:1.75rem;}
-    .stat{padding:0;} .stat + .stat{border-left:0;}
-    section{padding-top:4.5rem;}
-    .feature,.work{grid-template-columns:1fr;gap:1.5rem;}
-    .work:nth-child(even) .media{order:0;}
-    .hero-media{margin-top:2.5rem;border-radius:1rem;}
-    .works{gap:3.5rem;margin-top:2.5rem;}
-    .spec .row{grid-template-columns:1fr auto;gap:.35rem 1rem;padding:.9rem 0;}
-    .spec .v{grid-column:1/-1;} .spec .s{text-align:left;grid-row:1;grid-column:2;}
-    .txtcard{aspect-ratio:auto;padding:1.5rem;}
+  @media print{
+    .topbar,.btn,.tape{display:none;}
+    body{background:#fff;}
+    .hero-card,.sheet,.ledger,.frame{box-shadow:none;}
+    .proj,.note-card{break-inside:avoid;}
+    .memory{background:#fff;color:#000;}
+    .memory p,.mem-stats span{color:#333;}
   }
 </style>
 </head>
 <body>
 
-<div class="nav"><div class="in"><b>王祖俊杰</b><span>数字媒体 · 2026</span></div></div>
-
-<header>
-  <div class="wrap">
-    <div class="eyebrow">2026 人工智能赛道 · 校赛选拔</div>
-    <h1>我做的<span>九个东西</span></h1>
-    <p class="lead">都是自己做的，有几件是跟别人搭的，每个下面都写了我在里头干什么。点开能看，打不开的给了截图。</p>
-    <div class="stats">
-      <div class="stat"><b data-count="9">9<i>个</i></b><span>项目 · 7 个个人完成</span></div>
-      <div class="stat"><b data-count="212">212<i>件</i></b><span>交付物 · 33 个项目归档</span></div>
-      <div class="stat"><b data-count="0">0<i>云端</i></b><span>核心链路在本机</span></div>
-    </div>
+<div class="topbar">
+  <div class="in">
+    <a class="brand" href="#top">王祖俊杰 · 作品档案</a>
+    <nav>
+      <a href="#toc">目录</a>
+      <a href="#memory">记忆海</a>
+    </nav>
   </div>
+</div>
+
+<main id="top">
+
+<header class="hero">
   <div class="wrap">
-    <div class="hero-media reveal">
-      <img id="heroImg" src="assets/p/memory.jpg" alt="记忆海：两百多件交付物摊成的一张星球图" width="1200" height="750">
-      <div class="cap">记忆海 · 两百多件交付物、三十几个项目，一张手写透视的星球图</div>
+    <div class="hero-card">
+      <div>
+        <div class="eyebrow">2026 人工智能赛道 · 校赛作品档案</div>
+        <h1>我做的<br><em>八组</em>东西</h1>
+        <p class="lead">八组作品，每组写清我做了什么、拿什么证明、东西从哪来。记忆海是上面八组的底账，单独放在最后。</p>
+      </div>
+      <aside class="hero-meta">
+        <div class="stamp"><i>2026</i><b>人工智能</b><span>作品档案 · 校赛</span></div>
+        <dl>
+          <div><dt>作者</dt><dd>王祖俊杰</dd></div>
+          <div><dt>专业</dt><dd>数字媒体</dd></div>
+          <div><dt>赛道</dt><dd>人工智能</dd></div>
+          <div><dt>收录</dt><dd>8 组 + 附 1</dd></div>
+          <div><dt>更新</dt><dd>2026.12.09</dd></div>
+        </dl>
+      </aside>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>08</b><span>组作品</span></div>
+      <div class="stat"><b>212</b><span>件交付物归档</span></div>
+      <div class="stat"><b>95%</b><span>土豆片内容由我完成</span></div>
+      <div class="stat"><b>0</b><span>云端核心链路</span></div>
     </div>
   </div>
 </header>
 
-<div class="wrap">
+<section class="sec" id="toc">
+  <div class="wrap">
+    <div class="sec-head"><h2>目录</h2><span>CONTENTS · 2026</span></div>
+    <ol class="toc-list">
+      <li><a class="toc-row" href="#p01"><span class="n">01</span><span class="t">DSH 本地扩展</span><span class="ld"></span><span class="tag">人工智能 · 4 件</span><span class="pg">001</span></a></li>
+      <li><a class="toc-row" href="#p02"><span class="n">02</span><span class="t">琪 · 桌宠</span><span class="ld"></span><span class="tag">个人 · 开源</span><span class="pg">002</span></a></li>
+      <li><a class="toc-row" href="#p03"><span class="n">03</span><span class="t">鲸鱼女仆 3D</span><span class="ld"></span><span class="tag">个人</span><span class="pg">003</span></a></li>
+      <li><a class="toc-row" href="#p04"><span class="n">04</span><span class="t">提灯角色</span><span class="ld"></span><span class="tag">个人</span><span class="pg">004</span></a></li>
+      <li><a class="toc-row" href="#p05"><span class="n">05</span><span class="t">脆尚道 · 土豆片</span><span class="ld"></span><span class="tag">团队 4 人</span><span class="pg">005</span></a></li>
+      <li><a class="toc-row" href="#p06"><span class="n">06</span><span class="t">AIGC 短片 · 本地出片</span><span class="ld"></span><span class="tag">个人</span><span class="pg">006</span></a></li>
+      <li><a class="toc-row" href="#p07"><span class="n">07</span><span class="t">AI 作业抄袭 · 竖屏短剧</span><span class="ld"></span><span class="tag">个人</span><span class="pg">007</span></a></li>
+      <li><a class="toc-row" href="#p08"><span class="n">08</span><span class="t">野性地球剪辑</span><span class="ld"></span><span class="tag">个人</span><span class="pg">008</span></a></li>
+      <li><a class="toc-row extra" href="#memory"><span class="n">附</span><span class="t">记忆海 · 档案入口</span><span class="ld"></span><span class="tag">不编号</span><span class="pg">—</span></a></li>
+    </ol>
+  </div>
+</section>
 
-  <section>
-    <div class="feature reveal">
-      <div class="media"><img loading="lazy" src="assets/p/pet.jpg" alt="琪 · 桌宠：Live2D 角色与对话卡片" width="1200" height="800"></div>
-      <div>
-        <span class="work-no no" style="font-size:.8125rem;color:var(--ink2)">02 · 个人 · 开源</span>
-        <h3>琪 · 桌宠</h3>
-        <p>点一下说话，流式回话，本地语音合成。渲染、对话、语音三件事在一个窗口里闭环——不是三个软件拼起来的。</p>
-        <div class="facts">
-          <div><span>对话</span><b>SSE 流式，边生成边显示</b></div>
-          <div><span>语音</span><b>本地合成 · 断网可用</b></div>
-          <div><span>渲染</span><b>Live2D · 口型跟语音走</b></div>
+<section class="proj" id="p01">
+  <div class="wrap">
+    <div class="proj-grid">
+      <div class="media">
+        <div class="sheet">
+          <div class="sheet-head"><span>LOCAL EXTENSIONS</span><b>04</b></div>
+          <ol class="plug">
+            <li><b>dsh-group-chat</b><span>多模型群聊</span></li>
+            <li><b>dsh-pet-music</b><span>音乐驱动桌宠</span></li>
+            <li><b>dsh-video-deepread</b><span>视频深度转写</span></li>
+            <li><b>dsh-split-task</b><span>任务拆分</span></li>
+          </ol>
+          <div class="sheet-foot">全部在本机 DSH 平台里点得开</div>
         </div>
       </div>
+      <div>
+        <div class="phead"><span class="pnum">01</span><span class="ptrack">人工智能赛道 · 插件</span></div>
+        <h2>DSH 本地扩展</h2>
+        <p class="sub">四个插件，四个能点开的入口</p>
+        <dl class="facts">
+          <div><dt>我做</dt><dd>提需求、参与实现、装进平台。群聊让多个模型按顺序接话，后面的能读到前面的；视频转写把任意一条视频读成本地文字；桌宠让音乐驱动动作；任务拆分把一个活拆成能派下去的步骤。</dd></div>
+          <div><dt>证明</dt><dd>四个入口在本机 DSH 里都能点开，群聊和视频转写可以当场跑。</dd></div>
+          <div><dt>来源</dt><dd>个人 · 本机 DSH 平台</dd></div>
+        </dl>
+        <p class="note">四个都能当场点开。</p>
+      </div>
     </div>
-  </section>
+    <div class="pfoot"><span>WZJ · WORKS ARCHIVE</span><span>01 / 08</span></div>
+  </div>
+</section>
 
-  <section>
-    <div class="sh reveal">技术清单</div>
-    <p class="sd reveal">右边这列写的是我怎么证明它。老师问基本技能，我只能当场跑给他看。</p>
-    <div class="spec reveal">
-      <div class="row"><div class="k">Python</div><div class="v">把七道工序串成一条能跑的流程</div><div class="s">看代码</div></div>
-      <div class="row"><div class="k">FFmpeg</div><div class="v">切、压、转、拼、抽帧、合音轨</div><div class="s">现场跑</div></div>
-      <div class="row"><div class="k">Whisper</div><div class="v">本地转写：视频变成带时间戳的字幕</div><div class="s on">现场演示</div></div>
-      <div class="row"><div class="k">TTS</div><div class="v">本地合成口播，断网也能出声</div><div class="s on">现场演示</div></div>
-      <div class="row"><div class="k">ComfyUI + LTX</div><div class="v">本机出图出镜头，5 秒片最快 79 秒</div><div class="s">看成片</div></div>
-      <div class="row"><div class="k">Live2D / PIXI</div><div class="v">桌宠渲染层，口型动作跟着语音走</div><div class="s on">现场演示</div></div>
-      <div class="row"><div class="k">Blender</div><div class="v">角色与包装建模，导出 GLB 进网页</div><div class="s">看成片</div></div>
-      <div class="row"><div class="k">Three.js / Canvas</div><div class="v">3D 展厅与记忆海的透视投影</div><div class="s">点开就看</div></div>
-      <div class="row"><div class="k">HTML / CSS</div><div class="v">单文件页面，双击就开，不依赖 CDN</div><div class="s">这一页就是</div></div>
-      <div class="row"><div class="k">Photoshop 脚本</div><div class="v">批量出图、套版、改尺寸</div><div class="s">看成片</div></div>
+<section class="proj alt" id="p02">
+  <div class="wrap">
+    <div class="proj-grid">
+      <div class="media">
+        <figure class="frame">
+          <span class="tape a"></span><span class="tape b"></span>
+          <div class="shot"><img loading="lazy" src="assets/p/pet.jpg" alt="琪 · 桌宠：Live2D 角色与对话窗口" width="1200" height="800"></div>
+          <figcaption>琪 · 桌面角色与对话窗口</figcaption>
+        </figure>
+      </div>
+      <div>
+        <div class="phead"><span class="pnum">02</span><span class="ptrack">个人 · 开源</span></div>
+        <h2>琪 · 桌宠</h2>
+        <p class="sub">会说话的桌面角色</p>
+        <dl class="facts">
+          <div><dt>我做</dt><dd>渲染、对话、语音放在一个窗口里。点一下开始说话，回话边生成边显示，口型跟着语音走；语音合成在本机，断网也能出声。</dd></div>
+          <div><dt>证明</dt><dd>现场点一下就能演示。Live2D 模型、对话链路、语音合成都在同一台机器上。</dd></div>
+          <div><dt>来源</dt><dd>个人 · 开源 · 模型底子 Hiyori</dd></div>
+        </dl>
+      </div>
     </div>
-  </section>
+    <div class="pfoot"><span>WZJ · WORKS ARCHIVE</span><span>02 / 08</span></div>
+  </div>
+</section>
 
-  <section>
-    <div class="sh reveal">九个东西，三种来源</div>
-    <p class="sd reveal">按"能不能现场证明"排，不按年头排。哪件是自己的、哪件是团队的、哪件不是我的，都写在每段里。</p>
-
-    <div class="works">
-
-      <article class="work reveal">
-        <div class="txtcard">
-          <div class="mono">
-            <b>dsh-group-chat</b>　多模型群聊<br>
-            <b>dsh-pet-music</b>　音乐驱动桌宠<br>
-            <b>dsh-video-deepread</b>　视频深度转写<br>
-            <b>dsh-split-task</b>　任务拆分
-          </div>
-        </div>
-        <div>
-          <div class="no">01</div>
-          <h3>DSH 本地扩展 · 4 件</h3>
-          <p>四个都是我提需求、参与实现、集成进平台的插件。多模型群聊让四个模型按顺序接话，后面的能看见前面的；视频转写把任意一条视频读成本地文字。</p>
-          <div class="meta"><span>Python</span><span>插件协议</span><span>多模型编排</span></div>
-          <div class="src">来源 <em>个人 · 本机</em></div>
-        </div>
-      </article>
-
-      <article class="work reveal">
-        <div class="media portrait"><img loading="lazy" src="assets/p/tideng.jpg" alt="提灯角色：九版设定图与二次元正稿" width="1000" height="1300"></div>
-        <div>
-          <div class="no">05</div>
-          <h3>提灯角色</h3>
-          <p>九版设定图迭代。从本地 ComfyUI 出稿，到云端模型收敛风格，最后落成二次元正稿和一致性三视图——同一张脸换了九个版本还能是同一个人。</p>
-          <div class="meta"><span>ComfyUI</span><span>提示词工程</span><span>版本对照</span></div>
-          <div class="src">来源 <em>个人 · 开源</em></div>
-        </div>
-      </article>
-
-      <article class="work reveal">
-        <div class="media"><img loading="lazy" src="assets/p/potato3d.jpg" alt="脆尚道 3D 展厅" width="1200" height="750"></div>
-        <div>
-          <div class="no">08</div>
-          <h3>脆尚道 · 土豆片</h3>
-          <p>团队四人的完整交付：品牌版式与六色色带、袋型 3D 建模、IP「当当」十六个表情、官网十六种口味加 3D 展厅、四条品牌短片。校赛 236 分第 25 名，三等奖线 238。</p>
-          <div class="meta"><span>Blender</span><span>Three.js</span><span>包装设计</span><span>4 条短片</span></div>
-          <div class="src">来源 <em>团队 · 4 人</em></div>
-        </div>
-      </article>
-
-      <article class="work reveal">
-        <div class="media"><img loading="lazy" src="assets/p/shortfilm.jpg" alt="大肥鱼全本地短片剧照" width="1200" height="700"></div>
-        <div>
-          <div class="no">07</div>
-          <h3>AIGC 短片 · 本地出片</h3>
-          <p>多版成片加本地 LTX 样片。5 秒片最快 79 秒出，两段式放大到 1280×704；叙事短片 22.9 秒、七镜、全本地生成加本地配音和硬字幕。</p>
-          <div class="meta"><span>LTX-Video</span><span>本地推理</span><span>ffmpeg 烧字幕</span></div>
-          <div class="src">来源 <em>个人 · 开源</em></div>
-        </div>
-      </article>
-
-      <article class="work reveal">
-        <div class="media portrait"><img loading="lazy" src="assets/p/homework.jpg" alt="AI 作业抄袭短剧剧照" width="700" height="1244"></div>
-        <div>
-          <div class="no">07b</div>
-          <h3>AI 作业抄袭 · 竖屏短剧</h3>
-          <p>五镜拼一条 25.9 秒竖屏片，现代校服配中式教室。生成、剪辑、字幕、配音都自己走完，导出就是能发的规格：1080×1920 / 30fps。</p>
-          <div class="meta"><span>图生视频</span><span>剪辑节奏</span><span>竖屏交付</span></div>
-          <div class="src">来源 <em>个人 · 开源</em></div>
-        </div>
-      </article>
-
-      <article class="work reveal">
-        <div class="media"><img loading="lazy" src="assets/p/whale3d.jpg" alt="鲸鱼女仆 3D 角色渲染" width="900" height="1190"></div>
-        <div>
-          <div class="no">04</div>
-          <h3>鲸鱼女仆 3D</h3>
-          <p>Blender 工程、GLB 导出、360° 真渲染转台。模型能直接进网页转着看，不是渲一张定妆图就交差。</p>
-          <div class="meta"><span>Blender</span><span>GLB</span><span>Three.js</span></div>
-          <div class="src">来源 <em>个人 · 开源</em></div>
-        </div>
-      </article>
-
-      <article class="work reveal">
-        <div class="txtcard">
-          <div class="mono">
-            镜头 <b>38</b><br>
-            时间线 <b>FCP XML</b><br>
-            交接 <b>可进剪辑软件继续改</b><br>
-            素材 <b>统一命名 · 可回溯</b>
-          </div>
-        </div>
-        <div>
-          <div class="no">06</div>
-          <h3>野性地球剪辑</h3>
-          <p>三十八个镜头拼成一条时间线，导出 FCP XML 交给剪辑软件继续改。这套流程的重点不是剪得多快，是交出去别人能接着做。</p>
-          <div class="meta"><span>剪辑节奏</span><span>FCP XML</span><span>素材管理</span></div>
-          <div class="src">来源 <em>个人 · 开源</em></div>
-        </div>
-      </article>
-
-      <article class="work reveal">
-        <div class="media"><img loading="lazy" src="assets/p/potato.jpg" alt="脆尚道官网首屏，十六种口味" width="1200" height="958"></div>
-        <div>
-          <div class="no">08b</div>
-          <h3>脆尚道 · 官网</h3>
-          <p>十六种口味的单文件官网，双击就开、不依赖 CDN。六色色带把十六个口味分成可读的组，不是堆一墙包装图。</p>
-          <div class="meta"><span>单文件</span><span>版式</span><span>色彩系统</span></div>
-          <div class="src">来源 <em>团队 · 4 人</em></div>
-        </div>
-      </article>
-
-      <article class="work reveal">
-        <div class="txtcard soft">
-          <div class="mono">
-            数据库联调笔记　<b>只讲这个</b><br>
-            不是我的作品　<b>边界写清</b><br>
-            我做的部分　<b>与它分开</b>
-          </div>
-        </div>
-        <div>
-          <div class="no">09</div>
-          <h3>护花使者</h3>
-          <p>不是我的作品。我只讲数据库联调的笔记，并且说清楚它和我做的部分边界在哪——拿别人的东西凑数，一问就露。</p>
-          <div class="meta"><span>联调笔记</span><span>不算作品</span></div>
-          <div class="src">来源 <em>第三方 · 跟学</em></div>
-        </div>
-      </article>
-
+<section class="proj" id="p03">
+  <div class="wrap">
+    <div class="proj-grid">
+      <div class="media">
+        <figure class="frame portrait">
+          <span class="tape a"></span><span class="tape b"></span>
+          <div class="shot"><img loading="lazy" src="assets/p/whale3d.jpg" alt="鲸鱼女仆 3D 角色渲染" width="900" height="1190"></div>
+          <figcaption>鲸鱼女仆 · 转台渲染</figcaption>
+        </figure>
+      </div>
+      <div>
+        <div class="phead"><span class="pnum">03</span><span class="ptrack">个人 · 三维</span></div>
+        <h2>鲸鱼女仆 3D</h2>
+        <p class="sub">能进网页转着看的角色</p>
+        <dl class="facts">
+          <div><dt>我做</dt><dd>Blender 工程、GLB 导出、360° 真渲染转台。模型导进网页能直接转，材质和轮廓经得起近看。</dd></div>
+          <div><dt>证明</dt><dd>网页里的转台就是这套模型，换角度不用重新渲图。</dd></div>
+          <div><dt>来源</dt><dd>个人 · 开源</dd></div>
+        </dl>
+      </div>
     </div>
-  </section>
+    <div class="pfoot"><span>WZJ · WORKS ARCHIVE</span><span>03 / 08</span></div>
+  </div>
+</section>
 
-  <section>
-    <div class="sh reveal">两个能直接点开的</div>
-    <p class="sd reveal">单文件，不带 CDN，手机点开就能转。</p>
-    <div class="cta reveal">
-      <a class="btn primary" href="memory-sea.html">记忆海 <span class="ar">›</span></a>
-      <a class="btn" href="potato-3d.html">脆尚道 3D 展厅 <span class="ar">›</span></a>
+<section class="proj alt" id="p04">
+  <div class="wrap">
+    <div class="proj-grid">
+      <div class="media">
+        <figure class="frame portrait">
+          <span class="tape a"></span><span class="tape b"></span>
+          <div class="shot"><img loading="lazy" src="assets/p/tideng.jpg" alt="提灯角色：九版设定图与二次元正稿" width="1000" height="1305"></div>
+          <figcaption>提灯角色 · 九版设定</figcaption>
+        </figure>
+      </div>
+      <div>
+        <div class="phead"><span class="pnum">04</span><span class="ptrack">个人 · 角色设计</span></div>
+        <h2>提灯角色</h2>
+        <p class="sub">同一张脸，九个版本</p>
+        <dl class="facts">
+          <div><dt>我做</dt><dd>九版设定迭代。先在本地 ComfyUI 出稿，再到云端模型收敛风格，最后落成二次元正稿和一致性三视图。</dd></div>
+          <div><dt>证明</dt><dd>九版摆在一起，脸、发型、服装结构对得上，能继续往下做设定。</dd></div>
+          <div><dt>来源</dt><dd>个人 · 开源</dd></div>
+        </dl>
+        <p class="note">九版都在，挑得出哪版定的稿。</p>
+      </div>
     </div>
-  </section>
+    <div class="pfoot"><span>WZJ · WORKS ARCHIVE</span><span>04 / 08</span></div>
+  </div>
+</section>
 
-</div>
+<section class="proj" id="p05">
+  <div class="wrap">
+    <div class="proj-grid">
+      <div class="media">
+        <div class="potato-stack">
+          <figure class="frame potato-main">
+            <span class="tape a"></span><span class="tape b"></span>
+            <div class="shot"><img loading="lazy" src="assets/p/potato.jpg" alt="脆尚道官网首屏，十六种口味" width="1200" height="958"></div>
+            <figcaption>官网 · 十六种口味</figcaption>
+          </figure>
+          <figure class="frame potato-sub">
+            <span class="tape a"></span>
+            <a class="shot" href="potato-3d.html"><img loading="lazy" src="assets/p/potato3d.jpg" alt="脆尚道 3D 展厅" width="1200" height="750"></a>
+            <figcaption><a href="potato-3d.html">3D 展厅 · 点开进去转 →</a></figcaption>
+          </figure>
+        </div>
+      </div>
+      <div>
+        <div class="phead"><span class="pnum">05</span><span class="ptrack">团队 · 4 人报名</span></div>
+        <h2>脆尚道 · 土豆片</h2>
+        <p class="sub">品牌、包装、3D、官网、短片，一套做完</p>
+        <dl class="facts">
+          <div><dt>我做</dt><dd>团队四人报名。品牌版式与六色色带、袋型 3D、IP「当当」十六个表情、官网十六种口味、3D 展厅、四条品牌短片——这些内容约 <strong>95% 由我完成</strong>。</dd></div>
+          <div><dt>成绩</dt><dd>校赛 236 分，第 25 名。三等奖线 238 分。</dd></div>
+          <div><dt>证明</dt><dd>官网和 3D 展厅都留了图，展厅能直接点进去转；四条短片在项目归档里连播。</dd></div>
+          <div><dt>来源</dt><dd>团队 · 4 人报名 · 内容约 95% 由我完成</dd></div>
+        </dl>
+        <p class="note">差 2 分。认。东西是真做完了。</p>
+      </div>
+    </div>
+    <div class="pfoot"><span>WZJ · WORKS ARCHIVE</span><span>05 / 08</span></div>
+  </div>
+</section>
 
-<footer><div class="wrap"><div class="in">
-  <span>© 2026 王祖俊杰 · 数字媒体</span>
-  <a href="https://github.com/wz-0129/works">GitHub · wz-0129/works</a>
-</div></div></footer>
+<section class="proj alt" id="p06">
+  <div class="wrap">
+    <div class="proj-grid">
+      <div class="media">
+        <figure class="frame">
+          <span class="tape a"></span><span class="tape b"></span>
+          <div class="shot"><img loading="lazy" src="assets/p/shortfilm.jpg" alt="大肥鱼全本地短片剧照" width="1200" height="700"></div>
+          <figcaption>《大肥鱼》· 七镜全本地生成</figcaption>
+        </figure>
+      </div>
+      <div>
+        <div class="phead"><span class="pnum">06</span><span class="ptrack">个人 · AIGC 影像</span></div>
+        <h2>AIGC 短片 · 本地出片</h2>
+        <p class="sub">从写镜头到烧字幕，全在本机</p>
+        <dl class="facts">
+          <div><dt>我做</dt><dd>ComfyUI + LTX-Video 出画面，edge-tts 配音，ffmpeg 烧字幕。5 秒片最快 79 秒；两段式放大到 1280×704；22.9 秒的叙事片七镜全本地生成。</dd></div>
+          <div><dt>证明</dt><dd>成片都在仓库里，参数和耗时写在 README；同一套流程能再跑一遍。</dd></div>
+          <div><dt>来源</dt><dd>个人 · 本机 · LTX-Video 2B · edge-tts</dd></div>
+        </dl>
+      </div>
+    </div>
+    <div class="pfoot"><span>WZJ · WORKS ARCHIVE</span><span>06 / 08</span></div>
+  </div>
+</section>
 
-<script>
-(function(){
-  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var items = [].slice.call(document.querySelectorAll('.reveal'));
+<section class="proj" id="p07">
+  <div class="wrap">
+    <div class="proj-grid">
+      <div class="media">
+        <figure class="frame phone">
+          <span class="tape a"></span><span class="tape b"></span>
+          <div class="shot"><img loading="lazy" src="assets/p/homework.jpg" alt="AI 作业抄袭短剧剧照，竖屏" width="700" height="1244"></div>
+          <figcaption>竖屏成片 · 1080×1920</figcaption>
+        </figure>
+      </div>
+      <div>
+        <div class="phead"><span class="pnum">07</span><span class="ptrack">个人 · 竖屏短剧</span></div>
+        <h2>AI 作业抄袭</h2>
+        <p class="sub">25.9 秒，五镜，竖屏</p>
+        <dl class="facts">
+          <div><dt>我做</dt><dd>五镜拼一条 25.9 秒竖屏短剧，现代校服配中式教室。生成、剪辑、字幕、配音都自己走完，导出 1080×1920 / 30fps。</dd></div>
+          <div><dt>证明</dt><dd>成片直接能发；分镜、台词、字幕在同一条时间线上对得齐。</dd></div>
+          <div><dt>来源</dt><dd>个人 · 豆包 Seedance 图生视频</dd></div>
+        </dl>
+      </div>
+    </div>
+    <div class="pfoot"><span>WZJ · WORKS ARCHIVE</span><span>07 / 08</span></div>
+  </div>
+</section>
 
-  // 滚动渐显：只有 JS 跑起来才进入"待显"状态，JS 挂了内容也照常可见
-  if (!reduce && 'IntersectionObserver' in window) {
-    items.forEach(function(el){ el.classList.add('pre'); });
-    var io = new IntersectionObserver(function(entries){
-      entries.forEach(function(e){
-        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
-      });
-    }, { rootMargin: '0px 0px -10% 0px', threshold: 0.12 });
-    items.forEach(function(el){ io.observe(el); });
-  }
+<section class="proj alt" id="p08">
+  <div class="wrap">
+    <div class="proj-grid">
+      <div class="media">
+        <div class="ledger">
+          <div class="ledger-head"><span>FIELD EDIT / 2026</span><span>FCP XML</span></div>
+          <div class="big">38<small>SHOTS</small></div>
+          <div class="cap">三十八个镜头，一条时间线</div>
+          <div class="strips"><i></i><i class="o"></i><i></i><i></i><i class="o"></i><i></i><i></i></div>
+          <div class="ruler"></div>
+          <div class="ledger-foot"><span>SHOT 01</span><span>素材统一命名</span><span>SHOT 38</span></div>
+        </div>
+      </div>
+      <div>
+        <div class="phead"><span class="pnum">08</span><span class="ptrack">个人 · 剪辑</span></div>
+        <h2>野性地球</h2>
+        <p class="sub">三十八个镜头，交出去还能接着剪</p>
+        <dl class="facts">
+          <div><dt>我做</dt><dd>三十八个镜头拼成一条时间线，导出 FCP XML 交给剪辑软件继续改。素材统一命名，镜头能回溯到原片。</dd></div>
+          <div><dt>证明</dt><dd>XML 导进剪辑软件，轨和切点都在；别人接手不用重剪。</dd></div>
+          <div><dt>来源</dt><dd>个人 · 剪辑与素材整理</dd></div>
+        </dl>
+        <p class="note">交出去，别人能接着剪。</p>
+      </div>
+    </div>
+    <div class="pfoot"><span>WZJ · WORKS ARCHIVE</span><span>08 / 08</span></div>
+  </div>
+</section>
 
-  // 数字滚动
-  var nums = [].slice.call(document.querySelectorAll('[data-count]'));
-  if (!reduce) {
-    nums.forEach(function(el){
-      var target = parseInt(el.getAttribute('data-count'), 10) || 0;
-      var suffix = el.querySelector('i');
-      var suffixHTML = suffix ? suffix.outerHTML : '';
-      var t0 = null, dur = 900;
-      function frame(t){
-        if (!t0) t0 = t;
-        var p = Math.min(1, (t - t0) / dur);
-        var eased = 1 - Math.pow(1 - p, 3);
-        el.innerHTML = Math.round(target * eased) + suffixHTML;
-        if (p < 1) requestAnimationFrame(frame);
-      }
-      el._count = function(){ requestAnimationFrame(frame); };
-    });
-    var io2 = new IntersectionObserver(function(entries){
-      entries.forEach(function(e){
-        if (e.isIntersecting) { (e.target._count || function(){})(); io2.unobserve(e.target); }
-      });
-    }, { threshold: 0.4 });
-    nums.forEach(function(el){ io2.observe(el); });
-    // 兜底：1.6 秒后强制落到终值（rAF 被挂起时也不会停在 0）
-    setTimeout(function(){
-      nums.forEach(function(el){
-        var t = parseInt(el.getAttribute('data-count'),10)||0;
-        var i = el.querySelector('i');
-        el.innerHTML = t + (i ? i.outerHTML : '');
-      });
-    }, 1600);
+<section class="memory" id="memory">
+  <div class="wrap">
+    <div class="mem-grid">
+      <div>
+        <div class="mem-kicker">附 · 不编号 · 档案底账</div>
+        <h2>记忆海</h2>
+        <p>两百多件交付物、三十几个项目，摊成一张手写透视的星球图。它是上面八组的底账，不算第九件作品；想按项目翻旧账，从这里进。</p>
+        <div class="mem-stats">
+          <div><b>212</b><span>件交付物</span></div>
+          <div><b>33</b><span>个项目归档</span></div>
+          <div><b>1</b><span>张星球图</span></div>
+        </div>
+        <a class="btn" href="memory-sea.html">翻开底账 <span>→</span></a>
+      </div>
+      <a class="mem-shot" href="memory-sea.html">
+        <span class="tape a"></span><span class="tape b"></span>
+        <img loading="lazy" src="assets/p/memory.jpg" alt="记忆海：两百多件交付物摊成的一张星球图" width="1200" height="672">
+        <span>星球图 · 点开进档案</span>
+      </a>
+    </div>
+  </div>
+</section>
 
-  }
+<section class="sec notes" id="notes">
+  <div class="wrap">
+    <div class="sec-head"><h2>三点口径</h2><span>THE RULES</span></div>
+    <div class="note-grid">
+      <div class="note-card">
+        <div class="n">一</div>
+        <h3>别人的产品</h3>
+        <p>品牌方的东西、平台和模型、免费素材的出处，都按原样写。不是我做的，不挂我的名字。</p>
+      </div>
+      <div class="note-card">
+        <div class="n">二</div>
+        <h3>我们做的</h3>
+        <p>土豆片四人报名，品牌、包装、3D、官网、短片这些内容约 95% 由我完成。校赛 236 分，第 25 名，三等奖线 238 分。</p>
+      </div>
+      <div class="note-card">
+        <div class="n">三</div>
+        <h3>AI 负责什么</h3>
+        <p>画面生成、转写、配音、渲染交给工具；选题、版式、剪辑判断、验收和交付由人定。</p>
+      </div>
+    </div>
+  </div>
+</section>
 
-  // Hero 轻微视差
-  var hero = document.getElementById('heroImg');
-  if (hero && !reduce) {
-    var raf = null;
-    function onScroll(){
-      if (raf) return;
-      raf = requestAnimationFrame(function(){
-        var y = Math.min(window.scrollY, 600);
-        hero.style.transform = 'translate3d(0,' + (y * 0.12).toFixed(1) + 'px,0)';
-        raf = null;
-      });
-    }
-    window.addEventListener('scroll', onScroll, { passive: true });
-  }
-})();
-</script>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <span>© 2026 王祖俊杰 · 数字媒体 · 更新 2026.12.09</span>
+      <span class="links">
+        <a href="https://github.com/wz-0129/works">GitHub · wz-0129/works</a>
+        <a href="memory-sea.html">记忆海</a>
+        <a href="potato-3d.html">土豆片 3D 展厅</a>
+        <a href="#top">回到顶部 ↑</a>
+      </span>
+    </div>
+  </div>
+</footer>
 
 </body>
 </html>
