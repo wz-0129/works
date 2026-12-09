@@ -69,11 +69,18 @@
   .eyebrow{font-family:var(--mono);font-size:.72rem;letter-spacing:.18em;color:var(--orange);}
   .hero h1{
     font-family:var(--serif);font-weight:700;
-    font-size:clamp(2.9rem,7vw,4.9rem);
-    line-height:1.06;letter-spacing:.02em;margin:.9rem 0 0;
+    font-size:clamp(3.3rem,8vw,5.6rem);
+    line-height:1.06;letter-spacing:.06em;margin:.9rem 0 0;
   }
   .hero h1 em{font-style:normal;color:var(--orange);}
+  .role{margin-top:1rem;font-size:1.02rem;font-weight:600;letter-spacing:.05em;color:var(--ink-2);}
+  .role span{color:var(--orange);}
   .lead{margin-top:1.4rem;max-width:34rem;font-size:1rem;line-height:1.9;color:var(--ink-2);}
+  .hero-cta{display:flex;gap:.8rem;margin-top:1.7rem;flex-wrap:wrap;}
+  .hero-cta a{display:inline-flex;align-items:center;gap:.5rem;padding:.72rem 1.1rem;text-decoration:none;font-size:.82rem;letter-spacing:.06em;border:1px solid var(--ink);transition:background .18s ease,color .18s ease;}
+  .hero-cta a.primary{background:var(--ink);color:var(--paper);}
+  .hero-cta a.primary:hover{background:var(--orange);border-color:var(--orange);}
+  .hero-cta a.ghost:hover{background:rgba(18,22,34,.06);}
   .hero-meta{border-left:1px solid var(--line-soft);padding-left:clamp(1rem,3vw,2rem);display:flex;flex-direction:column;justify-content:space-between;}
   .stamp{
     width:118px;height:118px;border:2.5px solid var(--stamp);border-radius:50%;
@@ -95,6 +102,21 @@
   .stat:first-child{border-left:0;}
   .stat b{display:block;font-family:var(--serif);font-size:clamp(1.8rem,4vw,2.6rem);font-weight:700;line-height:1;letter-spacing:.01em;}
   .stat span{display:block;margin-top:.5rem;font-size:.72rem;color:var(--muted);letter-spacing:.06em;}
+
+  /* 先看四件 */
+  .picks{padding-top:3rem;}
+  .picks-head{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;border-bottom:2px solid var(--ink);padding-bottom:.7rem;}
+  .picks-head h2{font-family:var(--serif);font-size:clamp(1.25rem,2.4vw,1.55rem);letter-spacing:.08em;}
+  .picks-head span{font-family:var(--mono);font-size:.64rem;letter-spacing:.18em;color:var(--muted);}
+  .pick-grid{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--line);}
+  .pick{display:flex;flex-direction:column;gap:.3rem;padding:1.15rem 1rem 1.3rem;border-left:1px solid var(--line-soft);text-decoration:none;transition:background .18s ease;}
+  .pick:first-child{border-left:0;}
+  .pick:hover{background:rgba(226,80,15,.06);}
+  .pick .pn{font-family:var(--mono);font-size:.66rem;letter-spacing:.1em;color:var(--orange);}
+  .pick .pc{font-family:var(--mono);font-size:.58rem;letter-spacing:.16em;color:var(--muted);}
+  .pick h3{font-family:var(--serif);font-size:1.02rem;line-height:1.4;letter-spacing:.03em;margin-top:.15rem;}
+  .pick p{font-size:.79rem;line-height:1.7;color:var(--ink-2);}
+  .pick .go{margin-top:auto;padding-top:.75rem;font-size:.72rem;letter-spacing:.06em;color:var(--orange);}
 
   /* 目录 */
   .sec{padding-top:4.6rem;}
@@ -126,6 +148,8 @@
   .ptrack{font-family:var(--mono);font-size:.66rem;letter-spacing:.18em;color:var(--muted);}
   .proj h2{font-family:var(--serif);font-size:clamp(1.75rem,3.6vw,2.5rem);line-height:1.18;letter-spacing:.03em;}
   .sub{margin-top:.45rem;font-size:.88rem;color:var(--muted);letter-spacing:.02em;}
+  .chips{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.9rem;}
+  .chip{font-family:var(--mono);font-size:.6rem;letter-spacing:.06em;color:#4A453B;background:rgba(18,22,34,.05);border:1px solid var(--line-soft);padding:.26rem .55rem;border-radius:999px;white-space:nowrap;}
 
   .facts{margin-top:1.6rem;border-top:1px solid var(--line);}
   .facts > div{display:grid;grid-template-columns:4.3rem 1fr;gap:1rem;padding:.92rem 0;border-bottom:1px solid var(--line-soft);}
@@ -233,6 +257,9 @@
     .stats{grid-template-columns:repeat(2,1fr);}
     .stat:nth-child(3){border-left:0;}
     .stat:nth-child(n+3){border-top:1px solid var(--line-soft);}
+    .pick-grid{grid-template-columns:repeat(2,1fr);}
+    .pick:nth-child(3){border-left:0;}
+    .pick:nth-child(n+3){border-top:1px solid var(--line-soft);}
     .proj-grid{grid-template-columns:1fr;gap:1.8rem;}
     .proj.alt .media{order:0;}
     .proj.alt .frame{transform:rotate(-1.2deg);}
@@ -247,12 +274,17 @@
     .topbar nav{gap:1rem;}
     .brand{font-size:.8rem;letter-spacing:.04em;}
     .hero{padding-top:2.2rem;}
-    .hero h1{font-size:2.75rem;}
+    .hero h1{font-size:3rem;}
+    .role{font-size:.92rem;line-height:1.7;}
     .lead{font-size:.94rem;}
+    .hero-cta a{padding:.66rem .9rem;font-size:.78rem;}
     .hero-meta{flex-direction:column;align-items:flex-start;}
     .stamp{width:100px;height:100px;}
     .stat{padding:1.1rem .4rem;}
     .stat span{font-size:.66rem;}
+    .pick-grid{grid-template-columns:1fr;}
+    .pick{border-left:0;border-top:1px solid var(--line-soft);padding:1rem .2rem 1.1rem;}
+    .pick:first-child{border-top:0;}
     .toc-row{grid-template-columns:2.1rem 1fr 2.8rem;gap:.7rem;}
     .toc-row .ld,.toc-row .tag{display:none;}
     .facts > div{grid-template-columns:3.6rem 1fr;gap:.75rem;}
@@ -300,9 +332,14 @@
   <div class="wrap">
     <div class="hero-card">
       <div>
-        <div class="eyebrow">2026 人工智能赛道 · 校赛作品档案</div>
-        <h1>我做的<br><em>八组</em>东西</h1>
-        <p class="lead">八组作品，每组写清我做了什么、拿什么证明、东西从哪来。记忆海是上面八组的底账，单独放在最后。</p>
+        <div class="eyebrow">2026 人工智能赛道 · 校赛作品集</div>
+        <h1>王祖俊杰</h1>
+        <p class="role">数字媒体学生 <span>/</span> AI 应用 · 3D 角色 · AIGC 影像 · 品牌全案</p>
+        <p class="lead">我把 AI 做成本机能跑、能点开的东西：四个 DSH 插件、会自己过时间的 3D 房间、能转的角色，还有从写镜头到烧字幕全在本机的短片。下面八组，每组都写清我做了什么、拿什么证明。</p>
+        <div class="hero-cta">
+          <a class="primary" href="#picks">先看四件 →</a>
+          <a class="ghost" href="#toc">全部八组</a>
+        </div>
       </div>
       <aside class="hero-meta">
         <div class="stamp"><i>2026</i><b>人工智能</b><span>作品档案 · 校赛</span></div>
@@ -319,23 +356,55 @@
       <div class="stat"><b>08</b><span>组作品</span></div>
       <div class="stat"><b>212</b><span>件交付物归档</span></div>
       <div class="stat"><b>95%</b><span>土豆片内容由我完成</span></div>
-      <div class="stat"><b>0</b><span>云端核心链路</span></div>
+      <div class="stat"><b>4</b><span>条本地 AI 链路</span></div>
     </div>
   </div>
 </header>
+
+<section class="picks" id="picks">
+  <div class="wrap">
+    <div class="picks-head"><h2>先看这四件</h2><span>30 秒判断 · 4 / 8</span></div>
+    <div class="pick-grid">
+      <a class="pick" href="#p01">
+        <span class="pn">01</span><span class="pc">AI 应用 · 本机</span>
+        <h3>DSH 本地扩展</h3>
+        <p>四个插件，都是能点开、能现场跑的入口。</p>
+        <span class="go">看证据 →</span>
+      </a>
+      <a class="pick" href="#p04">
+        <span class="pn">04</span><span class="pc">3D + 交互 · 个人</span>
+        <h3>大肥鱼的小屋</h3>
+        <p>会过时间的房间，昼夜、对话和记忆都在本机。</p>
+        <span class="go">看证据 →</span>
+      </a>
+      <a class="pick" href="#p06">
+        <span class="pn">06</span><span class="pc">品牌全案 · 团队 4 人</span>
+        <h3>脆尚道 · 土豆片</h3>
+        <p>品牌、包装、3D、官网、短片，内容约 95% 由我完成。</p>
+        <span class="go">看证据 →</span>
+      </a>
+      <a class="pick" href="#p07">
+        <span class="pn">07</span><span class="pc">AIGC 影像 · 全本地</span>
+        <h3>AIGC 短片</h3>
+        <p>七镜全本地生成，22.9 秒，流程能再跑一遍。</p>
+        <span class="go">看证据 →</span>
+      </a>
+    </div>
+  </div>
+</section>
 
 <section class="sec" id="toc">
   <div class="wrap">
     <div class="sec-head"><h2>目录</h2><span>CONTENTS · 2026</span></div>
     <ol class="toc-list">
-      <li><a class="toc-row" href="#p01"><span class="n">01</span><span class="t">DSH 本地扩展</span><span class="ld"></span><span class="tag">人工智能 · 4 件</span><span class="pg">001</span></a></li>
+      <li><a class="toc-row" href="#p01"><span class="n">01</span><span class="t">DSH 本地扩展</span><span class="ld"></span><span class="tag">4 个入口 · 可现场跑</span><span class="pg">001</span></a></li>
       <li><a class="toc-row" href="#p02"><span class="n">02</span><span class="t">琪 · 桌宠</span><span class="ld"></span><span class="tag">个人 · 开源</span><span class="pg">002</span></a></li>
-      <li><a class="toc-row" href="#p03"><span class="n">03</span><span class="t">鲸鱼女仆 3D</span><span class="ld"></span><span class="tag">个人</span><span class="pg">003</span></a></li>
-      <li><a class="toc-row" href="#p04"><span class="n">04</span><span class="t">大肥鱼的小屋</span><span class="ld"></span><span class="tag">个人 · 3D + AI</span><span class="pg">004</span></a></li>
-      <li><a class="toc-row" href="#p05"><span class="n">05</span><span class="t">大肥鱼 · 自拍</span><span class="ld"></span><span class="tag">个人 · AIGC</span><span class="pg">005</span></a></li>
-      <li><a class="toc-row" href="#p06"><span class="n">06</span><span class="t">脆尚道 · 土豆片</span><span class="ld"></span><span class="tag">团队 4 人</span><span class="pg">006</span></a></li>
-      <li><a class="toc-row" href="#p07"><span class="n">07</span><span class="t">AIGC 短片 · 本地出片</span><span class="ld"></span><span class="tag">个人</span><span class="pg">007</span></a></li>
-      <li><a class="toc-row" href="#p08"><span class="n">08</span><span class="t">AI 作业抄袭 · 竖屏短剧</span><span class="ld"></span><span class="tag">个人</span><span class="pg">008</span></a></li>
+      <li><a class="toc-row" href="#p03"><span class="n">03</span><span class="t">鲸鱼女仆 3D</span><span class="ld"></span><span class="tag">GLB · 360° 转台</span><span class="pg">003</span></a></li>
+      <li><a class="toc-row" href="#p04"><span class="n">04</span><span class="t">大肥鱼的小屋</span><span class="ld"></span><span class="tag">3D 场景 · 本地记忆</span><span class="pg">004</span></a></li>
+      <li><a class="toc-row" href="#p05"><span class="n">05</span><span class="t">大肥鱼 · 自拍</span><span class="ld"></span><span class="tag">AIGC · 14 秒竖屏</span><span class="pg">005</span></a></li>
+      <li><a class="toc-row" href="#p06"><span class="n">06</span><span class="t">脆尚道 · 土豆片</span><span class="ld"></span><span class="tag">品牌全案 · 内容约 95%</span><span class="pg">006</span></a></li>
+      <li><a class="toc-row" href="#p07"><span class="n">07</span><span class="t">AIGC 短片 · 本地出片</span><span class="ld"></span><span class="tag">7 镜 · 22.9 秒</span><span class="pg">007</span></a></li>
+      <li><a class="toc-row" href="#p08"><span class="n">08</span><span class="t">AI 作业抄袭 · 竖屏短剧</span><span class="ld"></span><span class="tag">5 镜 · 25.9 秒</span><span class="pg">008</span></a></li>
       <li><a class="toc-row extra" href="#memory"><span class="n">附</span><span class="t">记忆海 · 档案入口</span><span class="ld"></span><span class="tag">不编号</span><span class="pg">—</span></a></li>
     </ol>
   </div>
@@ -360,6 +429,7 @@
         <div class="phead"><span class="pnum">01</span><span class="ptrack">人工智能赛道 · 插件</span></div>
         <h2>DSH 本地扩展</h2>
         <p class="sub">四个插件，四个能点开的入口</p>
+        <div class="chips"><span class="chip">本机运行</span><span class="chip">4 个插件</span><span class="chip">可现场演示</span></div>
         <dl class="facts">
           <div><dt>我做</dt><dd>提需求、参与实现、装进平台。群聊让多个模型按顺序接话，后面的能读到前面的；视频转写把任意一条视频读成本地文字；桌宠让音乐驱动动作；任务拆分把一个活拆成能派下去的步骤。</dd></div>
           <div><dt>证明</dt><dd>四个入口在本机 DSH 里都能点开，群聊和视频转写可以当场跑。</dd></div>
@@ -386,6 +456,7 @@
         <div class="phead"><span class="pnum">02</span><span class="ptrack">个人 · 开源</span></div>
         <h2>琪 · 桌宠</h2>
         <p class="sub">会说话的桌面角色</p>
+        <div class="chips"><span class="chip">Live2D</span><span class="chip">本地语音</span><span class="chip">开源</span></div>
         <dl class="facts">
           <div><dt>我做</dt><dd>渲染、对话、语音放在一个窗口里。点一下开始说话，回话边生成边显示，口型跟着语音走；语音合成在本机，断网也能出声。</dd></div>
           <div><dt>证明</dt><dd>现场点一下就能演示。Live2D 模型、对话链路、语音合成都在同一台机器上。</dd></div>
@@ -411,6 +482,7 @@
         <div class="phead"><span class="pnum">03</span><span class="ptrack">个人 · 三维</span></div>
         <h2>鲸鱼女仆 3D</h2>
         <p class="sub">能进网页转着看的角色</p>
+        <div class="chips"><span class="chip">Blender</span><span class="chip">GLB</span><span class="chip">360° 转台</span></div>
         <dl class="facts">
           <div><dt>我做</dt><dd>Blender 工程、GLB 导出、360° 真渲染转台。模型导进网页能直接转，材质和轮廓经得起近看。</dd></div>
           <div><dt>证明</dt><dd>网页里的转台就是这套模型，换角度不用重新渲图。</dd></div>
@@ -443,6 +515,7 @@
         <div class="phead"><span class="pnum">04</span><span class="ptrack">个人 · 3D + AI</span></div>
         <h2>大肥鱼的小屋</h2>
         <p class="sub">一间会自己过时间的屋子</p>
+        <div class="chips"><span class="chip">three.js</span><span class="chip">本地记忆</span><span class="chip">可交互 App</span></div>
         <dl class="facts">
           <div><dt>我做</dt><dd>Blender 无头建模出房间壳，导出 GLB 进 three.js；昼夜、窗外的城、终端日志、挂钟、对话都在本机跑。双击桌面 App 就开，有长期记忆，也会克制地先开口。</dd></div>
           <div><dt>证明</dt><dd>App 能点开：开灯关灯、开窗关窗、放音乐都真的改房间；她说过的话、记下的事落在本地 JSON / JSONL，能查来源。</dd></div>
@@ -476,6 +549,7 @@
         <div class="phead"><span class="pnum">05</span><span class="ptrack">个人 · AIGC 影像</span></div>
         <h2>大肥鱼 · 自拍</h2>
         <p class="sub">把立绘当成手机前置镜头</p>
+        <div class="chips"><span class="chip">1080×1920</span><span class="chip">14 秒</span><span class="chip">四版挑稿</span></div>
         <dl class="facts">
           <div><dt>我做</dt><dd>用大肥鱼立绘做自拍构图：前景留出手臂，窗边逆光，再补手持抖动、字幕和呼吸感。四版挑稿，落成 1080×1920 竖屏，14 秒成片。</dd></div>
           <div><dt>证明</dt><dd>竖屏片能直接发；四版自拍图摆在一起，能看出构图和光是怎么挑的。</dd></div>
@@ -509,6 +583,7 @@
         <div class="phead"><span class="pnum">06</span><span class="ptrack">团队 · 4 人报名</span></div>
         <h2>脆尚道 · 土豆片</h2>
         <p class="sub">品牌、包装、3D、官网、短片，一套做完</p>
+        <div class="chips"><span class="chip">品牌全案</span><span class="chip">16 种口味</span><span class="chip">校赛 236 分</span></div>
         <dl class="facts">
           <div><dt>我做</dt><dd>团队四人报名。品牌版式与六色色带、袋型 3D、IP「当当」十六个表情、官网十六种口味、3D 展厅、四条品牌短片——这些内容约 <strong>95% 由我完成</strong>。</dd></div>
           <div><dt>成绩</dt><dd>校赛 236 分，第 25 名。三等奖线 238 分。</dd></div>
@@ -536,6 +611,7 @@
         <div class="phead"><span class="pnum">07</span><span class="ptrack">个人 · AIGC 影像</span></div>
         <h2>AIGC 短片 · 本地出片</h2>
         <p class="sub">从写镜头到烧字幕，全在本机</p>
+        <div class="chips"><span class="chip">LTX-Video</span><span class="chip">22.9 秒</span><span class="chip">7 镜</span></div>
         <dl class="facts">
           <div><dt>我做</dt><dd>ComfyUI + LTX-Video 出画面，edge-tts 配音，ffmpeg 烧字幕。5 秒片最快 79 秒；两段式放大到 1280×704；22.9 秒的叙事片七镜全本地生成。</dd></div>
           <div><dt>证明</dt><dd>成片都在仓库里，参数和耗时写在 README；同一套流程能再跑一遍。</dd></div>
@@ -561,6 +637,7 @@
         <div class="phead"><span class="pnum">08</span><span class="ptrack">个人 · 竖屏短剧</span></div>
         <h2>AI 作业抄袭</h2>
         <p class="sub">25.9 秒，五镜，竖屏</p>
+        <div class="chips"><span class="chip">Seedance</span><span class="chip">1080×1920</span><span class="chip">5 镜</span></div>
         <dl class="facts">
           <div><dt>我做</dt><dd>五镜拼一条 25.9 秒竖屏短剧，现代校服配中式教室。生成、剪辑、字幕、配音都自己走完，导出 1080×1920 / 30fps。</dd></div>
           <div><dt>证明</dt><dd>成片直接能发；分镜、台词、字幕在同一条时间线上对得齐。</dd></div>
