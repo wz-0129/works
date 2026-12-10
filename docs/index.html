@@ -242,6 +242,12 @@
   .note-card .n{font-family:var(--serif);font-weight:700;font-size:1.5rem;color:var(--orange);line-height:1;}
   .note-card h3{font-family:var(--serif);font-size:1.05rem;letter-spacing:.06em;margin:.55rem 0 .45rem;}
   .note-card p{font-size:.86rem;line-height:1.85;color:var(--ink-2);}
+  .flow-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(1.2rem,3vw,2.4rem);margin-top:2rem;}
+  .flow-card{border-top:2px solid var(--ink);padding-top:1rem;}
+  .flow-card .n{font-family:var(--mono);font-size:.72rem;color:var(--orange);letter-spacing:.12em;}
+  .flow-card h3{font-family:var(--serif);font-size:1.05rem;letter-spacing:.06em;margin:.5rem 0 .4rem;}
+  .flow-card p{font-size:.86rem;line-height:1.85;color:var(--ink-2);}
+  .flow-tail{margin-top:1.6rem;font-size:.82rem;color:var(--ink-2);letter-spacing:.02em;}
 
   footer{margin-top:5.6rem;border-top:2px solid var(--ink);padding:1.4rem 0 3rem;}
   .foot{display:flex;justify-content:space-between;gap:1.4rem;flex-wrap:wrap;font-size:.72rem;color:var(--muted);letter-spacing:.04em;}
@@ -266,6 +272,7 @@
     .mem-grid{grid-template-columns:1fr;}
     .mem-shot{max-width:560px;}
     .note-grid{grid-template-columns:1fr;gap:1.6rem;}
+    .flow-grid{grid-template-columns:1fr;gap:1.6rem;}
     .note-card p{max-width:38rem;}
   }
   @media (max-width:640px){
@@ -638,6 +645,35 @@
         <p>画面生成、转写、配音、渲染交给工具；选题、版式、剪辑判断、验收和交付由人定。</p>
       </div>
     </div>
+  </div>
+</section>
+
+<section class="sec notes" id="flow">
+  <div class="wrap">
+    <div class="sec-head"><h2>四套工作流</h2><span>METHODS · 自建</span></div>
+    <div class="flow-grid">
+      <div class="flow-card">
+        <div class="n">01 / 答辩包</div>
+        <h3>成套交付，不交半件</h3>
+        <p>每页先用 PIL 画成 2560×1440 整版图，再铺进 16:9 空白页，同时出 PDF 兜底；配逐页讲稿（标秒数）、一页纸执行表和备份 zip。交付前跑 pack_check，查页数、缺图和旧口径。</p>
+      </div>
+      <div class="flow-card">
+        <div class="n">02 / 作品集</div>
+        <h3>改完就验，验完再发</h3>
+        <p>六组统一“我做 / 证明 / 来源”三段式；用无头 Chrome 截桌面和手机两版，查横向溢出和断图；改完自动打 zip，推送后再用带参数的线上地址复核，避开缓存。</p>
+      </div>
+      <div class="flow-card">
+        <div class="n">03 / 三人组 Skill</div>
+        <h3>拆活、找证据、挑错</h3>
+        <p>前台拆活，侦察只读找证据，工头按验收标准动手，验收逐条挑错；任务台账用 ledger.py 记，每一步都要求路径、命令输出或截图，不拿感觉验收。</p>
+      </div>
+      <div class="flow-card">
+        <div class="n">04 / 资料结构化</div>
+        <h3>截图也能变成档案</h3>
+        <p>长截图先 OCR，再按气泡左右区分说话人，引号里的原话放大目视复核，最后落成时间线、人物和关键原话；21 张聊天截图就是这样变成角色设定卡的。</p>
+      </div>
+    </div>
+    <p class="flow-tail">答辩包和三人组已经写成可复用的 Skill：<b>shumei</b> 管作业与交付，<b>workteam</b> 管拆活与验收。换一个项目，照同一套流程再跑一遍。</p>
   </div>
 </section>
 
